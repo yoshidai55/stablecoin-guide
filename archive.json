@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-28T11:31:10+09:00",
+  "updated": "2026-11-29T10:03:58+09:00",
   "items": [
+    {
+      "date": "2026-11-29",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting…",
+      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "important": false
+    },
     {
       "date": "2026-11-28",
       "title": "取引情報を保護するステーブルコイン決済、ミッドナイト・ファウンデーションなど3社が検討",
@@ -13,6 +20,13 @@
       "title": "トランプ一族関連のワールド・リバティ、32億円相当のイーサリアム系資産を清算",
       "summary": "トランプ一族が関与するワールドリバティ・フィナンシャルの関連ウォレットが、WETHとmETHを約2,000万ドル相当のステーブルコインに交換した。約1,659万USDCをDolomiteに送り、ETH、WETH、mETH…",
       "url": "https://coinpost.jp/?p=749830",
+      "important": false
+    },
+    {
+      "date": "2026-11-28",
+      "title": "株価が52週安値圏にあるマイニング大手ビットディア、テザーが約16億円で買い増し",
+      "summary": "ステーブルコイン発行大手テザーが、株価が52週安値を付けた25日にマイニング大手ビットディア株を約1,000万ドル買い増した。保有株は4,145万株、保有比率は17.9％となった。",
+      "url": "https://coinpost.jp/?p=749881",
       "important": false
     },
     {
@@ -6986,20 +7000,6 @@
       "summary": "韓国の大手生命保険会社・教保生命がブロックチェーン企業EQBRと共同で、ウォン建てステーブルコインによる保険料収納・保険金支払いの技術検証（PoC）を完了。法制化前の先手対応として保険業界初と位置づけた。",
       "url": "https://coinpost.jp/?p=719515",
       "important": false
-    },
-    {
-      "date": "2026-06-24",
-      "title": "チェーンリンク、外為決済の短縮プロジェクトに参画 韓国・欧州の金融機関と",
-      "summary": "チェーンリンクは、ステーブルコインを活用した国際決済モデルを構築して外国為替市場を再定義する共同プロジェクトProject Pangeaを発表。韓国・欧州の金融機関などと協業する。",
-      "url": "https://coinpost.jp/?p=719402",
-      "important": false
-    },
-    {
-      "date": "2026-06-24",
-      "title": "SBIとスターテイルのステーブルコイン「JPYSC」が近日発行開始か、金融庁が承認＝報道",
-      "summary": "JPYSCが近日に発行開始か SBIホールディングスとスターテイルグループ（Startale Group）が共同開発を進めている日本円ステーブルコイン「JPYSC」が、今週内にも発行開始されると、「日本経済新聞」が6月2…",
-      "url": "https://www.neweconomy.jp/posts/586128",
-      "important": true
     }
   ]
 }

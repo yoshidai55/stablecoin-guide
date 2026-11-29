@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-28T11:31:10+09:00",
+  "updated": "2026-11-29T10:03:58+09:00",
   "items": [
+    {
+      "date": "2026-11-28",
+      "title": "株価が52週安値圏にあるマイニング大手ビットディア、テザーが約16億円で買い増し",
+      "summary": "ステーブルコイン発行大手テザーが、株価が52週安値を付けた25日にマイニング大手ビットディア株を約1,000万ドル買い増した。保有株は4,145万株、保有比率は17.9％となった。",
+      "url": "https://coinpost.jp/?p=749881"
+    },
     {
       "date": "2026-11-28",
       "title": "取引情報を保護するステーブルコイン決済、ミッドナイト・ファウンデーションなど3社が検討",
@@ -20,22 +26,16 @@
       "url": "https://www.neweconomy.jp/posts/630808"
     },
     {
-      "date": "2026-11-27",
-      "title": "日銀・神山理事、中銀マネーのトークン化は「一つの選択肢」",
-      "summary": "日本銀行の神山一成理事が27日、IMFのセミナーで講演し、DLT連携サンドボックスで中銀マネーのトークン化も含めて検討していると説明した。トークン化国債の資金決済などに注目し、ステーブルコインには中銀マネーとの連携が重要…",
-      "url": "https://coinpost.jp/?p=749772"
+      "date": "2026-11-29",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting…",
+      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
     },
     {
       "date": "2026-11-27",
       "title": "What was Coinbase worth while Nasdaq was closed?",
       "summary": "A Thanksgiving buyer paid 106.24 USDC per Coinbase share. Whether that looked like a holiday rally depended on…",
       "url": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-      "summary": "Brazil’s stock exchange is working with six major financial institutions on a real-backed stablecoin that coul…",
-      "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }
