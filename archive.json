@@ -1,11 +1,18 @@
 {
-  "updated": "2026-11-29T10:03:58+09:00",
+  "updated": "2026-11-30T10:49:59+09:00",
   "items": [
     {
       "date": "2026-11-29",
       "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
       "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting…",
       "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "important": false
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": false
     },
     {
@@ -6992,13 +6999,6 @@
       "title": "【速報】国内初、SBIが信託型円ステーブルコイン「JPYSC」提供開始。イーサ上に100億円分発行へ",
       "summary": "JPYSCは初日から100億円分発行へ SBIグループおよびスターテイルグループ（Startale Group）が共同開発する、信託型円建てステーブルコイン「JPYSC」の発行および提供の開始が6月24日に発表された。信…",
       "url": "https://www.neweconomy.jp/posts/586241",
-      "important": false
-    },
-    {
-      "date": "2026-06-24",
-      "title": "韓国大手保険会社、ウォン建てステーブルコインで保険料納付などの概念実証完了",
-      "summary": "韓国の大手生命保険会社・教保生命がブロックチェーン企業EQBRと共同で、ウォン建てステーブルコインによる保険料収納・保険金支払いの技術検証（PoC）を完了。法制化前の先手対応として保険業界初と位置づけた。",
-      "url": "https://coinpost.jp/?p=719515",
       "important": false
     }
   ]
