@@ -1,41 +1,41 @@
 {
-  "updated": "2026-11-30T10:49:59+09:00",
+  "updated": "2026-12-01T18:17:13+09:00",
   "items": [
     {
-      "date": "2026-11-28",
-      "title": "株価が52週安値圏にあるマイニング大手ビットディア、テザーが約16億円で買い増し",
-      "summary": "ステーブルコイン発行大手テザーが、株価が52週安値を付けた25日にマイニング大手ビットディア株を約1,000万ドル買い増した。保有株は4,145万株、保有比率は17.9％となった。",
-      "url": "https://coinpost.jp/?p=749881"
+      "date": "2026-12-01",
+      "title": "テザー「USDT」、レイヤーゼロ開発の新チェーン「Zero」に公開初日より対応",
+      "summary": "USDT0の技術をUSDTに初めて直接統合 米ドル建てステーブルコイン「USDT」を発行するテザー（Tether）グループのテザーインターナショナル（Tether International）が、新たなブロックチェーン「…",
+      "url": "https://www.neweconomy.jp/posts/631470"
     },
     {
-      "date": "2026-11-28",
-      "title": "取引情報を保護するステーブルコイン決済、ミッドナイト・ファウンデーションなど3社が検討",
-      "summary": "プライバシー強化型チェーンを推進するミッドナイト・ファウンデーションなど3社が、ステーブルコイン決済の協業検討に向けた基本合意書を締結した。決済の高速化や加盟店取引の保護などを共同で検討する。",
-      "url": "https://coinpost.jp/?p=749845"
+      "date": "2026-12-01",
+      "title": "JPYCでAIエージェントとの会話からデータ購入、x402株式会社が決済に対応",
+      "summary": "x402株式会社が30日、AIとの会話からデータを購入できる「AgentPay402 MCP」α版で円建てステーブルコイン『JPYC』決済の提供を開始した。クロードとMuseの会話からの決済でもデータの受け取りを確認した…",
+      "url": "https://coinpost.jp/?p=750156"
     },
     {
-      "date": "2026-11-28",
-      "title": "トランプ一族関連のワールド・リバティ、32億円相当のイーサリアム系資産を清算",
-      "summary": "トランプ一族が関与するワールドリバティ・フィナンシャルの関連ウォレットが、WETHとmETHを約2,000万ドル相当のステーブルコインに交換した。約1,659万USDCをDolomiteに送り、ETH、WETH、mETH…",
-      "url": "https://coinpost.jp/?p=749830"
+      "date": "2026-12-01",
+      "title": "バイナンス、香港の1000種類超の株やETFの取引サービス開始へ",
+      "summary": "仮想通貨取引所バイナンスは、香港上場の1,000超の株やETFを同社のプラットフォームからステーブルコインUSDCで取引できるサービスを発表。選別した株についてはbStocksでも取引できるようにした。",
+      "url": "https://coinpost.jp/?p=750113"
     },
     {
-      "date": "2026-11-27",
-      "title": "HSBCの香港ドル建てステーブルコイン「RCHKD」、開始約1か月で利用者10万人突破",
-      "summary": "RCHKD利用者が提供開始1か月で10万人突破 香港の大手銀行である香港上海銀行（HSBC）が発行する香港ドル建てステーブルコイン「HSBCレッドコイン（HSBC RedCoin：RCHKD）」の利用者数が、10万人を突…",
-      "url": "https://www.neweconomy.jp/posts/630808"
+      "date": "2026-11-30",
+      "title": "ビットコインとステーブルコインは共存か競合か 業界3氏が議論",
+      "summary": "BITCOIN JAPAN 2026で、Progmat・JPYC・日本ビットコイン産業の3氏がビットコインとステーブルコインの関係を議論。決済の実態から凍結機能の是非、セルフカストディまで、共存か競合かをめぐる見解を伝え…",
+      "url": "https://coinpost.jp/?p=749793"
     },
     {
-      "date": "2026-11-29",
-      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-      "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
-      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "date": "2026-12-01",
+      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+      "summary": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming pa…",
+      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing"
     },
     {
-      "date": "2026-11-29",
-      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-      "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting…",
-      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
+      "date": "2026-11-30",
+      "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+      "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regu…",
+      "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
     }
   ]
 }
