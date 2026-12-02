@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-01T18:17:13+09:00",
+  "updated": "2026-12-03T00:58:08+09:00",
   "items": [
+    {
+      "date": "2026-12-03",
+      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "summary": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all…",
+      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+      "important": true
+    },
+    {
+      "date": "2026-12-02",
+      "title": "ロシアのモスクワ取引所とSPB取引所、暗号資産の現物取引を開始",
+      "summary": "BTC・ETH・USDTの3銘柄に対応 ロシアの主要証券取引所であるモスクワ取引所（MOEX）とSPB取引所（SPB Exchange）が、暗号資産（仮想通貨）の現物取引を12月1日に開始した。 取扱銘柄はビットコイン（…",
+      "url": "https://www.neweconomy.jp/posts/631805",
+      "important": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": "米ジーニアス法施行日までのステーブルコイン規則最終化は「困難」＝FRB見解",
+      "summary": "米金融規制当局で規則策定の進捗に差 米連邦準備制度理事会（FRB）の金融監督担当副議長であるミシェル・ボウマン（Michelle Bowman）氏が、米ステーブルコイン規制法「ジーニアス法（GENIUS Act）」の施行…",
+      "url": "https://www.neweconomy.jp/posts/631793",
+      "important": true
+    },
+    {
+      "date": "2026-12-02",
+      "title": "x402社、「AgentPay402 MCP」α版にJPYC決済追加。ClaudeやMuseでデータ購入",
+      "summary": "AIとの会話からPolygon上のJPYCでデータ購入が可能に AIエージェント向けの決済関連サービスを開発する国内企業のx402社が、MCPサーバー「エージェントペイ402 MCP（AgentPay402 MCP）」α…",
+      "url": "https://www.neweconomy.jp/posts/631783",
+      "important": true
+    },
+    {
+      "date": "2026-12-02",
+      "title": "バイナンスへのクジラ入金68.6％減 ビットコイン買い圧力が細る＝アナリスト",
+      "summary": "2025年9月以降、富裕層クジラによるバイナンスへのステーブルコイン入金が433億ドル減った。クリプトクアントのアナリストは米利上げや大規模清算、欧州の口座閉鎖が重なり、ビットコイン相場の買い圧力が細ったと分析する。",
+      "url": "https://coinpost.jp/?p=750253",
+      "important": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": "ブロックチェーン推進議連、オンチェーン金融と暗号資産税制を議論",
+      "summary": "自民党のブロックチェーン推進議員連盟が1日、会合を開いた。スターテイルの渡辺創太CEOがトークン化株式の定義や円建てステーブルコインの米国展開を提起したほか、業界団体が法人税の時価評価やステーキング報酬など暗号資産税制の…",
+      "url": "https://coinpost.jp/?p=750184",
+      "important": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": "米FRB副議長、ステーブルコイン規則は1月18日の施行に間に合わない可能性",
+      "summary": "米FRBのボウマン副議長は2日、ステーブルコイン規則の最終決定が2027年1月18日のジーニアス法施行に間に合わない可能性があると話した。米通貨監督庁は主要規則を確定済みで、FDICとNCUAも期限内に完了する見通しだ。",
+      "url": "https://coinpost.jp/?p=750227",
+      "important": true
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Why crypto companies are rushing to get national bank status",
+      "summary": "Fifteen crypto firms are still vying for the nationwide status of U.S. bank charters just as stablecoin issuan…",
+      "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+      "important": true
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+      "summary": "The frozen stablecoins moved to a Binance-labeled address through controls that bypass the wallet holder’s key…",
+      "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+      "important": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+      "summary": "The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take …",
+      "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "summary": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahe…",
+      "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+      "summary": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, aft…",
+      "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+      "important": false
+    },
     {
       "date": "2026-12-01",
       "title": "テザー「USDT」、レイヤーゼロ開発の新チェーン「Zero」に公開初日より対応",
@@ -28,6 +112,13 @@
       "summary": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming pa…",
       "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
       "important": false
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+      "summary": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto marke…",
+      "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
     },
     {
       "date": "2026-11-30",
@@ -6908,97 +6999,6 @@
       "title": "StablecoinX bets on Ethena ecosystem with Nasdaq debut",
       "summary": "USDe circulating supply has shrunk by 70% since the October bull market peak, when it topped $14 billion.",
       "url": "https://cointelegraph.com/news/stablecoinx-merges-with-tlgy-and-begins-trading-on-nasdaq-friday?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "BitGo cuts 15% of staff to sharpen focus on AI, stablecoins",
-      "summary": "BitGo co-founder and CEO Mike Belshe says the layoffs are “a one-time action” and the company doesn’t see the …",
-      "url": "https://cointelegraph.com/news/crypto-infrastructure-firm-bitgo-lays-off-15-of-staff?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "Asset management giant Invesco files for tokenized fund targeting stablecoin reserve market",
-      "summary": "The $2.5 trillion asset manager deepens its blockchain push after taking over Superstate's tokenized money mar…",
-      "url": "https://www.coindesk.com/business/2026/06/25/asset-management-giant-invesco-files-for-tokenized-fund-targeting-stablecoin-reserve-market",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "21shares trims 2026 crypto forecasts despite institutional adoption gains",
-      "summary": "Asset manager 21shares sees crypto infrastructure advancing faster than prices, as ETFs, stablecoins and predi…",
-      "url": "https://cointelegraph.com/news/21shares-trims-2026-crypto-forecasts-etf-adoption?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "Tether stablecoin flips Ether by market cap as ETH routs to $1.5K",
-      "summary": "Ether prices are currently back at crucial long-term support levels last visited in October 2023 and April 202…",
-      "url": "https://cointelegraph.com/news/tether-stablecoin-flips-ether-by-market-cap-as-eth-routs-to-15k?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "StablecoinX bets on Ethena ecosystem with Nasdaq debut",
-      "summary": "USDe circulating supply has shrunk by 70% since the October bull market peak, when it topped $14 billion.",
-      "url": "https://cointelegraph.com/news/stablecoinx-merges-with-tlgy-and-begins-trading-on-nasdaq-friday?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "BitGo cuts 15% of staff to sharpen focus on AI, stablecoins",
-      "summary": "BitGo co-founder and CEO Mike Belshe says the layoffs are “a one-time action” and the company doesn’t see the …",
-      "url": "https://cointelegraph.com/news/crypto-infrastructure-firm-bitgo-lays-off-15-of-staff?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-06-25",
-      "title": "【6/24話題】国内初、SBIが信託型円ステーブルコイン「JPYSC」提供開始、SBI VCトレードはリップルの「RLUSD」取扱開始、イーサリアム財団の新体制など（音声ニュース）",
-      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
-      "url": "https://www.neweconomy.jp/posts/586348",
-      "important": false
-    },
-    {
-      "date": "2026-06-25",
-      "title": "Credit unions managing $25B in assets join stablecoin infrastructure program",
-      "summary": "A new pilot from Stablecore, Circuit and Curql gives participating US credit unions access to test stablecoin …",
-      "url": "https://cointelegraph.com/news/credit-unions-join-stablecoin-infrastructure-program?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-      "important": false
-    },
-    {
-      "date": "2026-06-25",
-      "title": "Trump cancels signing of housing bill with CBDC ban",
-      "summary": "The 21st Century ROAD to Housing Act included a provision that the US Federal Reserve was barred from issuing …",
-      "url": "https://cointelegraph.com/news/donald-trump-cancels-signing-housing-bill-cbdc-ban?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-      "important": true
-    },
-    {
-      "date": "2026-06-25",
-      "title": "SBI to acquire Bitbank in $289M deal creating Japan's biggest crypto exchange",
-      "summary": "The Japanese financial conglomerate plans to take full control of Bitbank as it expands an ecosystem spanning …",
-      "url": "https://cointelegraph.com/news/sbi-acquire-bitbank-289-million-deal?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-      "important": true
-    },
-    {
-      "date": "2026-06-25",
-      "title": "Uniswap, Spark aim to build stablecoin FX market as banks, fintechs enter the industry",
-      "summary": "The protocols are building shared liquidity and trading infrastructure for a future with hundreds of competing…",
-      "url": "https://www.coindesk.com/business/2026/06/25/uniswap-spark-aim-to-build-stablecoin-fx-market-as-banks-fintechs-enter-the-industry",
-      "important": true
-    },
-    {
-      "date": "2026-06-25",
-      "title": "Spark migrates $150M in stablecoin to Uniswap to advance shared liquidity",
-      "summary": "Spark deployed approximately $150 million across two Uniswap v4 pools on Ethereum, while its DualPool hook and…",
-      "url": "https://cointelegraph.com/news/spark-deploys-150m-stablecoin-liquidity-uniswap-v4?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-      "important": false
-    },
-    {
-      "date": "2026-06-25",
-      "title": "Circle and Nomura join forces to target a $440 billion daily foreign exchange market in Japan",
-      "summary": "The stablecoin giant and the Japanese financial corporation plan to deploy cross-border foreign exchange settl…",
-      "url": "https://www.coindesk.com/markets/2026/06/25/circle-and-nomura-join-forces-to-target-a-usd750-billion-daily-foreign-exchange-market-in-japan",
       "important": false
     }
   ]

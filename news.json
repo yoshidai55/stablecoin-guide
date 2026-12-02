@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-01T18:17:13+09:00",
+  "updated": "2026-12-03T00:58:08+09:00",
   "items": [
     {
-      "date": "2026-12-01",
-      "title": "テザー「USDT」、レイヤーゼロ開発の新チェーン「Zero」に公開初日より対応",
-      "summary": "USDT0の技術をUSDTに初めて直接統合 米ドル建てステーブルコイン「USDT」を発行するテザー（Tether）グループのテザーインターナショナル（Tether International）が、新たなブロックチェーン「…",
-      "url": "https://www.neweconomy.jp/posts/631470"
+      "date": "2026-12-02",
+      "title": "ロシアのモスクワ取引所とSPB取引所、暗号資産の現物取引を開始",
+      "summary": "BTC・ETH・USDTの3銘柄に対応 ロシアの主要証券取引所であるモスクワ取引所（MOEX）とSPB取引所（SPB Exchange）が、暗号資産（仮想通貨）の現物取引を12月1日に開始した。 取扱銘柄はビットコイン（…",
+      "url": "https://www.neweconomy.jp/posts/631805"
     },
     {
-      "date": "2026-12-01",
-      "title": "JPYCでAIエージェントとの会話からデータ購入、x402株式会社が決済に対応",
-      "summary": "x402株式会社が30日、AIとの会話からデータを購入できる「AgentPay402 MCP」α版で円建てステーブルコイン『JPYC』決済の提供を開始した。クロードとMuseの会話からの決済でもデータの受け取りを確認した…",
-      "url": "https://coinpost.jp/?p=750156"
+      "date": "2026-12-02",
+      "title": "米ジーニアス法施行日までのステーブルコイン規則最終化は「困難」＝FRB見解",
+      "summary": "米金融規制当局で規則策定の進捗に差 米連邦準備制度理事会（FRB）の金融監督担当副議長であるミシェル・ボウマン（Michelle Bowman）氏が、米ステーブルコイン規制法「ジーニアス法（GENIUS Act）」の施行…",
+      "url": "https://www.neweconomy.jp/posts/631793"
     },
     {
-      "date": "2026-12-01",
-      "title": "バイナンス、香港の1000種類超の株やETFの取引サービス開始へ",
-      "summary": "仮想通貨取引所バイナンスは、香港上場の1,000超の株やETFを同社のプラットフォームからステーブルコインUSDCで取引できるサービスを発表。選別した株についてはbStocksでも取引できるようにした。",
-      "url": "https://coinpost.jp/?p=750113"
+      "date": "2026-12-02",
+      "title": "x402社、「AgentPay402 MCP」α版にJPYC決済追加。ClaudeやMuseでデータ購入",
+      "summary": "AIとの会話からPolygon上のJPYCでデータ購入が可能に AIエージェント向けの決済関連サービスを開発する国内企業のx402社が、MCPサーバー「エージェントペイ402 MCP（AgentPay402 MCP）」α…",
+      "url": "https://www.neweconomy.jp/posts/631783"
     },
     {
-      "date": "2026-11-30",
-      "title": "ビットコインとステーブルコインは共存か競合か 業界3氏が議論",
-      "summary": "BITCOIN JAPAN 2026で、Progmat・JPYC・日本ビットコイン産業の3氏がビットコインとステーブルコインの関係を議論。決済の実態から凍結機能の是非、セルフカストディまで、共存か競合かをめぐる見解を伝え…",
-      "url": "https://coinpost.jp/?p=749793"
+      "date": "2026-12-02",
+      "title": "バイナンスへのクジラ入金68.6％減 ビットコイン買い圧力が細る＝アナリスト",
+      "summary": "2025年9月以降、富裕層クジラによるバイナンスへのステーブルコイン入金が433億ドル減った。クリプトクアントのアナリストは米利上げや大規模清算、欧州の口座閉鎖が重なり、ビットコイン相場の買い圧力が細ったと分析する。",
+      "url": "https://coinpost.jp/?p=750253"
     },
     {
-      "date": "2026-12-01",
-      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
-      "summary": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming pa…",
-      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing"
+      "date": "2026-12-02",
+      "title": "ブロックチェーン推進議連、オンチェーン金融と暗号資産税制を議論",
+      "summary": "自民党のブロックチェーン推進議員連盟が1日、会合を開いた。スターテイルの渡辺創太CEOがトークン化株式の定義や円建てステーブルコインの米国展開を提起したほか、業界団体が法人税の時価評価やステーキング報酬など暗号資産税制の…",
+      "url": "https://coinpost.jp/?p=750184"
     },
     {
-      "date": "2026-11-30",
-      "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-      "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regu…",
-      "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
+      "date": "2026-12-02",
+      "title": "米FRB副議長、ステーブルコイン規則は1月18日の施行に間に合わない可能性",
+      "summary": "米FRBのボウマン副議長は2日、ステーブルコイン規則の最終決定が2027年1月18日のジーニアス法施行に間に合わない可能性があると話した。米通貨監督庁は主要規則を確定済みで、FDICとNCUAも期限内に完了する見通しだ。",
+      "url": "https://coinpost.jp/?p=750227"
     }
   ]
 }
