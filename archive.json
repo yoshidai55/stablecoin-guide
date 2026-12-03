@@ -1,12 +1,54 @@
 {
-  "updated": "2026-12-03T00:58:08+09:00",
+  "updated": "2026-12-04T05:26:45+09:00",
   "items": [
+    {
+      "date": "2026-12-04",
+      "title": "Who gets paid when stablecoins reach Jamaica?",
+      "summary": "Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to th…",
+      "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
     {
       "date": "2026-12-03",
       "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
       "summary": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all…",
       "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
       "important": true
+    },
+    {
+      "date": "2026-12-03",
+      "title": "ネクスト・テクノロジー、800ビットコインを追加売却 保有4534BTCに",
+      "summary": "ナスダック上場のビットコイン保有企業ネクスト・テクノロジーが11月29日に約800BTCを売却したと開示した。手取りは4,736万USDT。21日の売却と合わせ8日間で計約1,300BTCを手放し、資金はAI関連の研究開…",
+      "url": "https://coinpost.jp/?p=750551",
+      "important": true
+    },
+    {
+      "date": "2026-12-03",
+      "title": "ハイパーリキッド、収益でイーサリアムの3.6倍 ブラックロック比較",
+      "summary": "ブラックロックが主要7チェーンの比較報告書を公開。直近12カ月の収益はハイパーリキッドが首位で、イーサリアムの約3.6倍だった。イーサリアムはトークン化RWAとステーブルコインの過半を握るが、採用がトークン価値に直結しな…",
+      "url": "https://coinpost.jp/?p=750478",
+      "important": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+      "summary": "The Nasdaq-listed company sold at nearly double what it paid, took the money in tether's USDT and says more sa…",
+      "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+      "important": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+      "summary": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal exp…",
+      "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billi…",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "important": false
     },
     {
       "date": "2026-12-02",
@@ -6957,48 +6999,6 @@
       "title": "Crypto Biz: The cost of stacking sats",
       "summary": "CryptoQuant urged Strategy to pause Bitcoin buying as dividend coverage shrank. Meanwhile, CBOE eyes crypto pe…",
       "url": "https://cointelegraph.com/news/cryptoquant-strategy-bitcoin-cboe-perpetual-futures-chainlink-stablecoin-fx?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "Slash Card、イーサリアムUSDCのソラナへのブリッジ機能を実装",
-      "summary": "Slash Cardに新機能 ステーブルコインでカード決済可能な「Slash Card」に、新機能として「ブリッジ機能」が実装された。スラッシュビジョン（SLASH VISION）が6月25日に発表した。 ブリッジ機能実…",
-      "url": "https://www.neweconomy.jp/posts/587178",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "【正式発表】野村HDと米サークル、ステーブルコイン活用の次世代金融インフラ検討",
-      "summary": "野村HDとサークルが協業へ 野村ホールディングスが、米ドル建てステーブルコイン「USDC」発行元のサークル・インターネット・フィナンシャル（Circle Internet Financial：以下、サークル）と、デジタル…",
-      "url": "https://www.neweconomy.jp/posts/587122",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "予測市場ユーザーの6割、DEX未経験 W杯が大衆の入り口に＝Bitget Wallet調査",
-      "summary": "Bitget Walletが公表したポリマーケット利用者85万人超の90日間調査で、アクティブユーザーの約60％がDEX取引経験なしで参入していたことが判明。ステーブルコイン主体の資金流入やアプリ完結型の行動パターンが明…",
-      "url": "https://coinpost.jp/?p=720308",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "米インベスコ、ステーブルコイン準備金ファンドをSECに申請",
-      "summary": "インベスコが米SECにステーブルコイン準備金運用特化のMMF設立を申請した。ブラックロックやステートストリートなど大手も参入し、準備金ファンド市場の競争が激化している。",
-      "url": "https://coinpost.jp/?p=720169",
-      "important": true
-    },
-    {
-      "date": "2026-06-26",
-      "title": "Tether stablecoin flips Ether by market cap as ETH routs to $1.5K",
-      "summary": "Ether prices are currently back at crucial long-term support levels last visited in October 2023 and April 202…",
-      "url": "https://cointelegraph.com/news/tether-stablecoin-flips-ether-by-market-cap-as-eth-routs-to-15k?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-      "important": false
-    },
-    {
-      "date": "2026-06-26",
-      "title": "StablecoinX bets on Ethena ecosystem with Nasdaq debut",
-      "summary": "USDe circulating supply has shrunk by 70% since the October bull market peak, when it topped $14 billion.",
-      "url": "https://cointelegraph.com/news/stablecoinx-merges-with-tlgy-and-begins-trading-on-nasdaq-friday?utm_source=rss&utm_medium=rss&utm_campaign=rss",
       "important": false
     }
   ]
