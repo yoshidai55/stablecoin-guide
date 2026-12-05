@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:26:45+09:00",
+  "updated": "2026-12-05T11:18:51+09:00",
   "items": [
     {
       "date": "2026-12-04",
@@ -7,6 +7,20 @@
       "summary": "Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to th…",
       "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": false
+    },
+    {
+      "date": "2026-12-04",
+      "title": "【12/4話題】JPYCの償還上限1回100万円に、米テック大手の耐量子暗号移行要請の懸念でBTC価格急落、主要チェーンも対応方針公表など（音声ニュース）",
+      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
+      "url": "https://www.neweconomy.jp/posts/632705",
+      "important": true
+    },
+    {
+      "date": "2026-12-04",
+      "title": "米OCC、WLFIのステーブルコイン「USD1」のディペッグ調査へ",
+      "summary": "米OCCがUSD1のディペッグを調査へ 米通貨監督庁（OCC）が、暗号資産（仮想通貨）事業ワールド・リバティ・ファイナンシャル（World Liberty Financial：WLFI）が提供する米ドル建てステーブルコイ…",
+      "url": "https://www.neweconomy.jp/posts/632683",
+      "important": true
     },
     {
       "date": "2026-12-03",
@@ -6985,20 +6999,6 @@
       "title": "Tether putting $23 billion gold stockpile to work with bullion-backed loans",
       "summary": "The stablecoin issuer is extending its tokenized gold strategy by allowing holders of XAUT to borrow against t…",
       "url": "https://www.coindesk.com/business/2026/06/27/tether-putting-usd23-billion-gold-stockpile-to-work-with-bullion-backed-loans",
-      "important": false
-    },
-    {
-      "date": "2026-06-27",
-      "title": "エテナ関連トレジャリー企業「ステーブルコインX」がナスダック上場、450億円相当ENAを保有",
-      "summary": "仮想通貨エテナ（ENA）特化のトレジャリー企業ステーブルコインXがナスダックにSPAC上場。約30億枚のENAを保有し、「USDE」ティッカーで取引開始する。",
-      "url": "https://coinpost.jp/?p=720496",
-      "important": true
-    },
-    {
-      "date": "2026-06-27",
-      "title": "Crypto Biz: The cost of stacking sats",
-      "summary": "CryptoQuant urged Strategy to pause Bitcoin buying as dividend coverage shrank. Meanwhile, CBOE eyes crypto pe…",
-      "url": "https://cointelegraph.com/news/cryptoquant-strategy-bitcoin-cboe-perpetual-futures-chainlink-stablecoin-fx?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": false
     }
   ]
