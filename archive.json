@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-05T11:18:51+09:00",
+  "updated": "2026-12-06T10:31:14+09:00",
   "items": [
+    {
+      "date": "2026-12-05",
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreig…",
+      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "important": false
+    },
     {
       "date": "2026-12-04",
       "title": "Who gets paid when stablecoins reach Jamaica?",
@@ -6992,13 +6999,6 @@
       "title": "Tether's USDT jumps to 8.5% premium in India after crypto payment crackdown",
       "summary": "Raids on crypto payment firms in Bengaluru disrupted the pipeline that feeds dollar-pegged USDT to Indian plat…",
       "url": "https://www.coindesk.com/markets/2026/06/29/usdt-jumps-to-8-5-premium-in-india-after-crypto-payment-crackdown",
-      "important": false
-    },
-    {
-      "date": "2026-06-28",
-      "title": "Tether putting $23 billion gold stockpile to work with bullion-backed loans",
-      "summary": "The stablecoin issuer is extending its tokenized gold strategy by allowing holders of XAUT to borrow against t…",
-      "url": "https://www.coindesk.com/business/2026/06/27/tether-putting-usd23-billion-gold-stockpile-to-work-with-bullion-backed-loans",
       "important": false
     }
   ]
