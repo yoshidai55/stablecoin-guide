@@ -1,23 +1,35 @@
 {
-  "updated": "2026-12-06T10:31:14+09:00",
+  "updated": "2026-12-08T15:40:25+09:00",
   "items": [
     {
-      "date": "2026-12-04",
-      "title": "【12/4話題】JPYCの償還上限1回100万円に、米テック大手の耐量子暗号移行要請の懸念でBTC価格急落、主要チェーンも対応方針公表など（音声ニュース）",
-      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
-      "url": "https://www.neweconomy.jp/posts/632705"
+      "date": "2026-12-08",
+      "title": "英国、2027年からデジタル証券のステーブルコイン決済を容認へ",
+      "summary": "英中銀が銘柄ごとに審査、海外発行のステーブルコインも対象に 英財務省（HM Treasury）が、2027年から「デジタル証券サンドボックス（Digital Securities Sandbox：DSS）」でステーブルコ…",
+      "url": "https://www.neweconomy.jp/posts/633314"
     },
     {
-      "date": "2026-12-04",
-      "title": "米OCC、WLFIのステーブルコイン「USD1」のディペッグ調査へ",
-      "summary": "米OCCがUSD1のディペッグを調査へ 米通貨監督庁（OCC）が、暗号資産（仮想通貨）事業ワールド・リバティ・ファイナンシャル（World Liberty Financial：WLFI）が提供する米ドル建てステーブルコイ…",
-      "url": "https://www.neweconomy.jp/posts/632683"
+      "date": "2026-12-08",
+      "title": "米銀大手BNY、XRPとRLUSDをデジタル資産の保管基盤で対応 リップル社明かす",
+      "summary": "リップルのモニカ・ロング社長は、米銀大手BNYがXRPとRLUSDをデジタル資産の保管基盤で扱っていると明らかにした。BNYはRLUSDの準備金も保管しており、RLUSDの直接発行・償還の提供も進めているという。",
+      "url": "https://coinpost.jp/?p=751043"
     },
     {
-      "date": "2026-12-05",
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-      "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreig…",
-      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
+      "date": "2026-12-08",
+      "title": "CZ氏が過去1カ月でビットコイン買い増し、「ステーブルコインを使い切った」",
+      "summary": "バイナンス創業者のCZ氏は8日、この1カ月ほどでビットコインを買い増したとXで明らかにした。売却やレバレッジはなく現物のみで、ステーブルコインはほぼ使い切ったという。",
+      "url": "https://coinpost.jp/?p=751067"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+      "summary": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compet…",
+      "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking …",
+      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }
