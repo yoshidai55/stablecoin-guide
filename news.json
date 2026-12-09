@@ -1,35 +1,41 @@
 {
-  "updated": "2026-12-08T15:40:25+09:00",
+  "updated": "2026-12-09T13:35:36+09:00",
   "items": [
     {
-      "date": "2026-12-08",
-      "title": "英国、2027年からデジタル証券のステーブルコイン決済を容認へ",
-      "summary": "英中銀が銘柄ごとに審査、海外発行のステーブルコインも対象に 英財務省（HM Treasury）が、2027年から「デジタル証券サンドボックス（Digital Securities Sandbox：DSS）」でステーブルコ…",
-      "url": "https://www.neweconomy.jp/posts/633314"
+      "date": "2026-12-09",
+      "title": "決済向けL1「テンポ」、耐量子化へ28社連合 コインベースなど参加",
+      "summary": "ストライプが出資するブロックチェーンのテンポが、耐量子暗号への移行を進める28社連合を発足。コインベースやFireblocksが参加し、ウォレットやブリッジなどステーブルコイン決済の周辺インフラも2027年第1四半期まで…",
+      "url": "https://coinpost.jp/?p=751237"
     },
     {
       "date": "2026-12-08",
-      "title": "米銀大手BNY、XRPとRLUSDをデジタル資産の保管基盤で対応 リップル社明かす",
-      "summary": "リップルのモニカ・ロング社長は、米銀大手BNYがXRPとRLUSDをデジタル資産の保管基盤で扱っていると明らかにした。BNYはRLUSDの準備金も保管しており、RLUSDの直接発行・償還の提供も進めているという。",
-      "url": "https://coinpost.jp/?p=751043"
+      "title": "暗号屋、JPYC決済「すてぶるペイ」一般公開、加盟店募集開始",
+      "summary": "銀行振込を起点にJPYCで決済可能 ステーブルコイン決済サービス「すてぶるペイ（STBLpay）」の本番サービスを一般公開し、加盟店の募集を開始したと、同サービス提供元の暗号屋が12月7日に発表した。 すてぶるペイは、E…",
+      "url": "https://www.neweconomy.jp/posts/633684"
     },
     {
       "date": "2026-12-08",
-      "title": "CZ氏が過去1カ月でビットコイン買い増し、「ステーブルコインを使い切った」",
-      "summary": "バイナンス創業者のCZ氏は8日、この1カ月ほどでビットコインを買い増したとXで明らかにした。売却やレバレッジはなく現物のみで、ステーブルコインはほぼ使い切ったという。",
-      "url": "https://coinpost.jp/?p=751067"
+      "title": "暗号を揺るがす数学の進歩「公開型ブロックチェーンの強み示す機会に」サークル社CEOが見解",
+      "summary": "ステーブルコインを提供する米サークル社のCEOは、暗号技術への新たな脅威を巡り見解を公表。公開型ブロックチェーンは更新状況を外部から検証できる点が強みだと主張した。",
+      "url": "https://coinpost.jp/?p=751088"
     },
     {
       "date": "2026-12-08",
-      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-      "summary": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compet…",
-      "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "title": "ICE傘下の米先物取引所、暗号資産先物の証拠金にUSDC受け入れへ",
+      "summary": "顧客証拠金の対象にUSDC追加、12月21日発効予定 ニューヨーク証券取引所（NYSE）親会社のインターコンチネンタル・エクスチェンジ（Intercontinental Exchange：ICE）傘下にある米先物取引所I…",
+      "url": "https://www.neweconomy.jp/posts/633495"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in s…",
+      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "date": "2026-12-08",
-      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking …",
-      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public l…",
+      "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }

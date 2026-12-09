@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T15:40:25+09:00",
+  "updated": "2026-12-09T13:35:36+09:00",
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "決済向けL1「テンポ」、耐量子化へ28社連合 コインベースなど参加",
+      "summary": "ストライプが出資するブロックチェーンのテンポが、耐量子暗号への移行を進める28社連合を発足。コインベースやFireblocksが参加し、ウォレットやブリッジなどステーブルコイン決済の周辺インフラも2027年第1四半期まで…",
+      "url": "https://coinpost.jp/?p=751237",
+      "important": false
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in s…",
+      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
     {
       "date": "2026-12-08",
       "title": "英国、2027年からデジタル証券のステーブルコイン決済を容認へ",
@@ -35,6 +49,34 @@
       "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking …",
       "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "暗号屋、JPYC決済「すてぶるペイ」一般公開、加盟店募集開始",
+      "summary": "銀行振込を起点にJPYCで決済可能 ステーブルコイン決済サービス「すてぶるペイ（STBLpay）」の本番サービスを一般公開し、加盟店の募集を開始したと、同サービス提供元の暗号屋が12月7日に発表した。 すてぶるペイは、E…",
+      "url": "https://www.neweconomy.jp/posts/633684",
+      "important": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": "暗号を揺るがす数学の進歩「公開型ブロックチェーンの強み示す機会に」サークル社CEOが見解",
+      "summary": "ステーブルコインを提供する米サークル社のCEOは、暗号技術への新たな脅威を巡り見解を公表。公開型ブロックチェーンは更新状況を外部から検証できる点が強みだと主張した。",
+      "url": "https://coinpost.jp/?p=751088",
+      "important": false
+    },
+    {
+      "date": "2026-12-08",
+      "title": "ICE傘下の米先物取引所、暗号資産先物の証拠金にUSDC受け入れへ",
+      "summary": "顧客証拠金の対象にUSDC追加、12月21日発効予定 ニューヨーク証券取引所（NYSE）親会社のインターコンチネンタル・エクスチェンジ（Intercontinental Exchange：ICE）傘下にある米先物取引所I…",
+      "url": "https://www.neweconomy.jp/posts/633495",
+      "important": false
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public l…",
+      "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
     },
     {
       "date": "2026-12-05",
@@ -6958,48 +7000,6 @@
       "summary": "MetaMask launches Money Account it says offers up to 4% variable APY on mUSD stablecoin balances and card spen…",
       "url": "https://cointelegraph.com/news/metamask-money-account-musd-stablecoin-yield?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": true
-    },
-    {
-      "date": "2026-06-30",
-      "title": "Spiko links EU regulated T-bill funds to Coinbase stablecoin rails",
-      "summary": "Spiko integrated Coinbase Payments into two EU regulated UCITS Treasury funds, enabling USDC and EURC subscrip…",
-      "url": "https://cointelegraph.com/news/spiko-coinbase-stablecoin-payments-treasury-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-06-30",
-      "title": "UK to lower stablecoin capital buffers, undercutting EU's MiCA requirements",
-      "summary": "The Financial Conduct Authority's proposal follows the Bank of England's backtracking on the limit to the valu…",
-      "url": "https://www.coindesk.com/policy/2026/06/30/uk-to-lower-stablecoin-capital-buffers-undercutting-eu-s-mica-requirements",
-      "important": true
-    },
-    {
-      "date": "2026-06-30",
-      "title": "Tether trades at 7% to 10% premium in India. Exchanges say it's just supply and demand",
-      "summary": "Executives at major platforms CoinDCX and CoinSwitch say the premium reflects a demand-supply imbalance and th…",
-      "url": "https://www.coindesk.com/markets/2026/06/30/usdt-s-premium-in-india-jumps-to-10-exchanges-say-its-just-supply-and-demand",
-      "important": false
-    },
-    {
-      "date": "2026-06-29",
-      "title": "BIS warns stablecoins risk fragmenting global financial system",
-      "summary": "The Basel-based institution said that private digital tokens fall short of the requirements for sound money an…",
-      "url": "https://cointelegraph.com/news/bis-warns-stablecoins-risk-fragmenting-global-financial-system?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-06-29",
-      "title": "SOWAKA、日本法人設立 JPYC決済アプリ「ミセペイ」を7月トライアル開始",
-      "summary": "SOWAKA PTE.LTD.が2026年6月1日付で株式会社Sowaka Japanを設立。第一弾事業として、JPYC対応QR決済アプリ「MisePay（ミセペイ）」の7月トライアル開始と加盟店の追加募集を発表した。決…",
-      "url": "https://coinpost.jp/?p=720751",
-      "important": true
-    },
-    {
-      "date": "2026-06-29",
-      "title": "DeFiプロトコル「スパーク」、ユニスワップv4へ1.5億ドルのステーブルコイン流動性を移行",
-      "summary": "SparkがUniswap v4へステーブルコイン流動性を移行 ステーブルコイン流動性に注力するDeFi（分散型金融）プロトコル「スパーク（Spark）」に関連する1.5億ドル（約242億円）相当のステーブルコイン流動性…",
-      "url": "https://www.neweconomy.jp/posts/587499",
-      "important": false
     }
   ]
 }
