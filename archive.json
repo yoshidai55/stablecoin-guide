@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-09T13:35:36+09:00",
+  "updated": "2026-12-10T17:44:09+09:00",
   "items": [
+    {
+      "date": "2026-12-10",
+      "title": "サークル社のUSDC・EURC、英デジタル証券サンドボックスの決済資産として承認受け",
+      "summary": "米サークル社は、英中銀とFCAがステーブルコインUSDC・EURCを英デジタル証券サンドボックスの決済資産として承認したと発表した。英当局のトークン化ロードマップも解説する。",
+      "url": "https://coinpost.jp/?p=751528",
+      "important": false
+    },
+    {
+      "date": "2026-12-10",
+      "title": "米下院、議員・大統領の株購入禁止案を可決 仮想通貨含む案は否決",
+      "summary": "米下院は9日、議員や大統領、最高裁判事による株式購入を禁じる法案を賛成296、反対126で可決した。仮想通貨やステーブルコイン、DeFiまで対象に含めた対抗案は否決され、可決案の条文に仮想通貨の明記はない。",
+      "url": "https://coinpost.jp/?p=751491",
+      "important": true
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+      "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to res…",
+      "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
     {
       "date": "2026-12-09",
       "title": "決済向けL1「テンポ」、耐量子化へ28社連合 コインベースなど参加",
@@ -6979,27 +7000,6 @@
       "summary": "エテナは運用資産20兆ドル超のブラックロック運用システムにUSDeを採用すると発表。BUIDLをホワイトラベル製品の主要準備資産に採用するほか、BUIDLとステーブルコインの交換用に1億ドルの流動性ファシリティを供与する…",
       "url": "https://coinpost.jp/?p=720960",
       "important": false
-    },
-    {
-      "date": "2026-06-30",
-      "title": "Circle craters 17% as Stripe, Coinbase and BlackRock back rival stablecoin network",
-      "summary": "Open Standard's Open USD aims to let partners keep reserve income and eliminate minting fees, challenging Circ…",
-      "url": "https://www.coindesk.com/business/2026/06/30/circle-slides-8-as-stripe-coinbase-and-blackrock-back-rival-stablecoin-network",
-      "important": false
-    },
-    {
-      "date": "2026-06-30",
-      "title": "MetaMask launches Money Account with stablecoin yield and spending in one wallet",
-      "summary": "The launch reflects a broader push to make stablecoins more useful beyond trading and transfers.",
-      "url": "https://www.coindesk.com/tech/2026/06/30/metamask-launches-money-account-with-stablecoin-yield-and-spending-in-one-wallet",
-      "important": true
-    },
-    {
-      "date": "2026-06-30",
-      "title": "MetaMask launches stablecoin yield account with card spending",
-      "summary": "MetaMask launches Money Account it says offers up to 4% variable APY on mUSD stablecoin balances and card spen…",
-      "url": "https://cointelegraph.com/news/metamask-money-account-musd-stablecoin-yield?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": true
     }
   ]
 }

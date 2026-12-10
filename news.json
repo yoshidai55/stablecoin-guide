@@ -1,41 +1,29 @@
 {
-  "updated": "2026-12-09T13:35:36+09:00",
+  "updated": "2026-12-10T17:44:09+09:00",
   "items": [
     {
-      "date": "2026-12-09",
-      "title": "決済向けL1「テンポ」、耐量子化へ28社連合 コインベースなど参加",
-      "summary": "ストライプが出資するブロックチェーンのテンポが、耐量子暗号への移行を進める28社連合を発足。コインベースやFireblocksが参加し、ウォレットやブリッジなどステーブルコイン決済の周辺インフラも2027年第1四半期まで…",
-      "url": "https://coinpost.jp/?p=751237"
+      "date": "2026-12-10",
+      "title": "サークル社のUSDC・EURC、英デジタル証券サンドボックスの決済資産として承認受け",
+      "summary": "米サークル社は、英中銀とFCAがステーブルコインUSDC・EURCを英デジタル証券サンドボックスの決済資産として承認したと発表した。英当局のトークン化ロードマップも解説する。",
+      "url": "https://coinpost.jp/?p=751528"
     },
     {
-      "date": "2026-12-08",
-      "title": "暗号屋、JPYC決済「すてぶるペイ」一般公開、加盟店募集開始",
-      "summary": "銀行振込を起点にJPYCで決済可能 ステーブルコイン決済サービス「すてぶるペイ（STBLpay）」の本番サービスを一般公開し、加盟店の募集を開始したと、同サービス提供元の暗号屋が12月7日に発表した。 すてぶるペイは、E…",
-      "url": "https://www.neweconomy.jp/posts/633684"
+      "date": "2026-12-10",
+      "title": "米下院、議員・大統領の株購入禁止案を可決 仮想通貨含む案は否決",
+      "summary": "米下院は9日、議員や大統領、最高裁判事による株式購入を禁じる法案を賛成296、反対126で可決した。仮想通貨やステーブルコイン、DeFiまで対象に含めた対抗案は否決され、可決案の条文に仮想通貨の明記はない。",
+      "url": "https://coinpost.jp/?p=751491"
     },
     {
-      "date": "2026-12-08",
-      "title": "暗号を揺るがす数学の進歩「公開型ブロックチェーンの強み示す機会に」サークル社CEOが見解",
-      "summary": "ステーブルコインを提供する米サークル社のCEOは、暗号技術への新たな脅威を巡り見解を公表。公開型ブロックチェーンは更新状況を外部から検証できる点が強みだと主張した。",
-      "url": "https://coinpost.jp/?p=751088"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "ICE傘下の米先物取引所、暗号資産先物の証拠金にUSDC受け入れへ",
-      "summary": "顧客証拠金の対象にUSDC追加、12月21日発効予定 ニューヨーク証券取引所（NYSE）親会社のインターコンチネンタル・エクスチェンジ（Intercontinental Exchange：ICE）傘下にある米先物取引所I…",
-      "url": "https://www.neweconomy.jp/posts/633495"
+      "date": "2026-12-10",
+      "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+      "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to res…",
+      "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "date": "2026-12-09",
       "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
       "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in s…",
       "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public l…",
-      "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }
