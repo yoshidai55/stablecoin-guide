@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-10T17:44:09+09:00",
+  "updated": "2026-12-11T18:59:52+09:00",
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "NYSE系トークン化株式市場、清算にClear Street選定 アバランチ活用",
+      "summary": "Clear Streetは10日、NYSE系のトークン化株式の取引システム「NYSE Digital ATS」の清算ブローカーに選ばれたと発表した。アバランチの技術で構築した台帳で、株式トークンとステーブルコインを即時に…",
+      "url": "https://coinpost.jp/?p=751810",
+      "important": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "LINE NEXT、韓国の空港鉄道「AREX」乗車券を販売開始、JPYC決済に対応",
+      "summary": "座席指定からQR乗車券の発行までLINEで完結 LINEミニアプリ「ユニファイミニ（Unifi mini）」で、韓国の空港鉄道「AREX」の直通列車の乗車券が12月8日から販売開始されている。ラインネクスト（LINE N…",
+      "url": "https://www.neweconomy.jp/posts/634207",
+      "important": true
+    },
+    {
+      "date": "2026-12-11",
+      "title": "米FDIC、ステーブルコイン最終規則を承認 準備金保険は保有者に及ばず",
+      "summary": "米FDICは10日、ジーニアス法を実施する最終規則を承認した。銀行が子会社を通じて決済用ステーブルコインを発行する枠組みで、準備金や償還、資本の基準を定めた。準備金への預金保険は保有者には及ばないことも明確にした。",
+      "url": "https://coinpost.jp/?p=751757",
+      "important": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "クリアストリート、NYSE関連のトークン化株式基盤で清算業者に。アバランチ活用",
+      "summary": "アバランチL1で株式とステーブルコインの同時受け渡しへ 米金融サービス企業のクリアストリート（Clear Street）が、ニューヨーク証券取引所（NYSE）関連のトークン化株式向け代替取引システム（ATS）で、清算業者…",
+      "url": "https://www.neweconomy.jp/posts/634168",
+      "important": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "コインチェック、USDCに対応する決済サービス『Coincheck Pay』を開始",
+      "summary": "コインチェックが11日、米ドルステーブルコインUSDCで決済や寄付を受け付ける「Coincheck Pay」を開始した。導入第1号の京都の即成院が訪日客の賽銭受付に利用を開始した。",
+      "url": "https://coinpost.jp/?p=751768",
+      "important": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "x402社、日本株開示データAPIを公開 1回0.75JPYC",
+      "summary": "金融庁EDINETの開示書類をもとにした日本株データAPI「EDINET402」のα版を、x402株式会社が公開した。1銘柄0.75JPYCか0.005USDCのステーブルコイン決済で、公開買付や大量保有、5期分の財務を…",
+      "url": "https://coinpost.jp/?p=751700",
+      "important": true
+    },
+    {
+      "date": "2026-12-11",
+      "title": "US regulators push ahead with crypto rules before Democrats take control",
+      "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the indus…",
+      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
     {
       "date": "2026-12-10",
       "title": "サークル社のUSDC・EURC、英デジタル証券サンドボックスの決済資産として承認受け",
@@ -6951,55 +7000,6 @@
       "summary": "The move deepens BNY's partnership with Circle and builds on the bank's role as the primary custodian of USDC …",
       "url": "https://cointelegraph.com/news/bny-adds-usdc-minting-and-redemption-to-institutional-custody-platform?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": true
-    },
-    {
-      "date": "2026-06-30",
-      "title": "英FCA、暗号資産規制を来年10月に施行へ。ステーブルコイン要件は緩和",
-      "summary": "英国の暗号資産規制は来年10月25日に施行へ 英国の金融行動監視機構（FCA）は6月30日、特定の暗号資産（仮想通貨）関連活動を本格的に監督対象に組み入れる規制を公表するなか、業界からの反発を受け、ステーブルコイン発行者…",
-      "url": "https://www.neweconomy.jp/posts/587998",
-      "important": true
-    },
-    {
-      "date": "2026-06-30",
-      "title": "米サークル「USDC」と「EURC」、クロノスに対応開始。CCTPも導入",
-      "summary": "USDC・EURC・CCTPがCronosに導入 米サークル（Circle Internet Financial）発行の米ドル建てステーブルコイン「USDC」とユーロ建てステーブルコイン「EURC」が、レイヤー1ブロック…",
-      "url": "https://www.neweconomy.jp/posts/587983",
-      "important": false
-    },
-    {
-      "date": "2026-06-30",
-      "title": "LINE NEXT、Unifi Pay第3四半期グローバルローンチへ",
-      "summary": "LINE NEXTがステーブルコイン決済インフラ「Unifi Pay」を第3四半期にグローバルローンチ予定と発表。USDT・JPYC・IDRPに対応し、決済手数料ゼロを実現。開発者向け事前登録を開始した。",
-      "url": "https://coinpost.jp/?p=721069",
-      "important": true
-    },
-    {
-      "date": "2026-06-30",
-      "title": "米BNY、サークルとの提携拡大。USDCの保有・ミント・バーン機能を実装へ",
-      "summary": "機関向けステーブルコインサービスを拡充 米金融サービス大手のバンク・オブ・ニューヨーク・メロン（The Bank of New York Mellon Corporation：BNY）が、ステーブルコイン発行企業のサーク…",
-      "url": "https://www.neweconomy.jp/posts/587976",
-      "important": true
-    },
-    {
-      "date": "2026-06-30",
-      "title": "データチェーン、法人向けWeb3ウォレット「Datachain Wallet」でSOC2 Type1保証報告書を受領",
-      "summary": "Datachain WalletがSOC2 Type1保証報告書受領 ブロックチェーンのインターオペラビリティ（相互運用性）やステーブルコイン決済事業を手がけるデータチェーン（Datachain）が、「Datachain…",
-      "url": "https://www.neweconomy.jp/posts/587915",
-      "important": false
-    },
-    {
-      "date": "2026-06-30",
-      "title": "Ethena特化のステーブルコインXがナスダック上場、ENA総供給量の約20%保有",
-      "summary": "SPACとの企業結合完了、ナスダックで取引開始 エセナ（Ethena）のデジタルドル・エコシステムに特化した上場ステーブルコイン・インフラ企業ステーブルコインX（StablecoinX）が、特別買収目的会社（SPAC）の…",
-      "url": "https://www.neweconomy.jp/posts/587891",
-      "important": true
-    },
-    {
-      "date": "2026-06-30",
-      "title": "エテナのUSDe、ブラックロックの運用システムに採用 BUIDL交換に1億ドル供与",
-      "summary": "エテナは運用資産20兆ドル超のブラックロック運用システムにUSDeを採用すると発表。BUIDLをホワイトラベル製品の主要準備資産に採用するほか、BUIDLとステーブルコインの交換用に1億ドルの流動性ファシリティを供与する…",
-      "url": "https://coinpost.jp/?p=720960",
-      "important": false
     }
   ]
 }
