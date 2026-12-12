@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-11T18:59:52+09:00",
+  "updated": "2026-12-12T19:26:20+09:00",
   "items": [
     {
       "date": "2026-12-11",
-      "title": "NYSE系トークン化株式市場、清算にClear Street選定 アバランチ活用",
-      "summary": "Clear Streetは10日、NYSE系のトークン化株式の取引システム「NYSE Digital ATS」の清算ブローカーに選ばれたと発表した。アバランチの技術で構築した台帳で、株式トークンとステーブルコインを即時に…",
-      "url": "https://coinpost.jp/?p=751810"
+      "title": "【12/11話題】USDC決済サービス「Coincheck Pay」提供開始、クリアストリートがNYSE関連のトークン化株式基盤で清算業者になど（音声ニュース）",
+      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
+      "url": "https://www.neweconomy.jp/posts/634255"
     },
     {
       "date": "2026-12-11",
@@ -15,27 +15,9 @@
     },
     {
       "date": "2026-12-11",
-      "title": "米FDIC、ステーブルコイン最終規則を承認 準備金保険は保有者に及ばず",
-      "summary": "米FDICは10日、ジーニアス法を実施する最終規則を承認した。銀行が子会社を通じて決済用ステーブルコインを発行する枠組みで、準備金や償還、資本の基準を定めた。準備金への預金保険は保有者には及ばないことも明確にした。",
-      "url": "https://coinpost.jp/?p=751757"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "クリアストリート、NYSE関連のトークン化株式基盤で清算業者に。アバランチ活用",
-      "summary": "アバランチL1で株式とステーブルコインの同時受け渡しへ 米金融サービス企業のクリアストリート（Clear Street）が、ニューヨーク証券取引所（NYSE）関連のトークン化株式向け代替取引システム（ATS）で、清算業者…",
-      "url": "https://www.neweconomy.jp/posts/634168"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "コインチェック、USDCに対応する決済サービス『Coincheck Pay』を開始",
-      "summary": "コインチェックが11日、米ドルステーブルコインUSDCで決済や寄付を受け付ける「Coincheck Pay」を開始した。導入第1号の京都の即成院が訪日客の賽銭受付に利用を開始した。",
-      "url": "https://coinpost.jp/?p=751768"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "x402社、日本株開示データAPIを公開 1回0.75JPYC",
-      "summary": "金融庁EDINETの開示書類をもとにした日本株データAPI「EDINET402」のα版を、x402株式会社が公開した。1銘柄0.75JPYCか0.005USDCのステーブルコイン決済で、公開買付や大量保有、5期分の財務を…",
-      "url": "https://coinpost.jp/?p=751700"
+      "title": "US regulators push ahead with crypto rules before Democrats take control",
+      "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the indus…",
+      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }

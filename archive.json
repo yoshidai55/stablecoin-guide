@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:59:52+09:00",
+  "updated": "2026-12-12T19:26:20+09:00",
   "items": [
     {
       "date": "2026-12-11",
@@ -48,6 +48,13 @@
       "title": "US regulators push ahead with crypto rules before Democrats take control",
       "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the indus…",
       "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "【12/11話題】USDC決済サービス「Coincheck Pay」提供開始、クリアストリートがNYSE関連のトークン化株式基盤で清算業者になど（音声ニュース）",
+      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
+      "url": "https://www.neweconomy.jp/posts/634255",
       "important": false
     },
     {
@@ -6992,13 +6999,6 @@
       "title": "JPモルガン、ステーブルコインの「影の銀行化」警告 規制枠組みで提言",
       "summary": "米メガバンクJPモルガンは6月29日、仮想通貨規制の枠組みに関するレポートを公開し、利回り型ステーブルコインには従来の預金と同等の監督基準が必要だと主張。",
       "url": "https://coinpost.jp/?p=720856",
-      "important": true
-    },
-    {
-      "date": "2026-06-30",
-      "title": "BNY adds USDC minting and redemption to institutional custody platform",
-      "summary": "The move deepens BNY's partnership with Circle and builds on the bank's role as the primary custodian of USDC …",
-      "url": "https://cointelegraph.com/news/bny-adds-usdc-minting-and-redemption-to-institutional-custody-platform?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": true
     }
   ]
