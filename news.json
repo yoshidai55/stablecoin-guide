@@ -1,23 +1,41 @@
 {
-  "updated": "2026-12-12T19:26:20+09:00",
+  "updated": "2026-12-14T17:55:04+09:00",
   "items": [
     {
-      "date": "2026-12-11",
-      "title": "【12/11話題】USDC決済サービス「Coincheck Pay」提供開始、クリアストリートがNYSE関連のトークン化株式基盤で清算業者になど（音声ニュース）",
-      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
-      "url": "https://www.neweconomy.jp/posts/634255"
+      "date": "2026-12-14",
+      "title": "SBI、韓国Kbankとステーブルコイン送金・決済で基本合意。JPYSC活用検証へ",
+      "summary": "SBI新生銀行とKbankがテストネットで概念実証を予定 SBIホールディングスが、韓国のインターネット専業銀行ケイバンク（Kbank）と、ステーブルコインを活用した国際送金・決済分野での協業に向けた基本合意書を締結した…",
+      "url": "https://www.neweconomy.jp/posts/634577"
     },
     {
-      "date": "2026-12-11",
-      "title": "LINE NEXT、韓国の空港鉄道「AREX」乗車券を販売開始、JPYC決済に対応",
-      "summary": "座席指定からQR乗車券の発行までLINEで完結 LINEミニアプリ「ユニファイミニ（Unifi mini）」で、韓国の空港鉄道「AREX」の直通列車の乗車券が12月8日から販売開始されている。ラインネクスト（LINE N…",
-      "url": "https://www.neweconomy.jp/posts/634207"
+      "date": "2026-12-14",
+      "title": "米FDIC、ジーニアス法実施の最終規則を承認、銀行子会社によるステーブルコイン発行へ",
+      "summary": "FDICがジーニアス法実施の最終規則を承認 米連邦預金保険公社（FDIC）の理事会が、決済用ステーブルコインを規制する米連邦法「ジーニアス法（GENIUS Act）」の実施に向けた最終規則を承認したと12月10日に発表し…",
+      "url": "https://www.neweconomy.jp/posts/634556"
     },
     {
-      "date": "2026-12-11",
-      "title": "US regulators push ahead with crypto rules before Democrats take control",
-      "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the indus…",
-      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "date": "2026-12-14",
+      "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施",
+      "summary": "一般利用者を対象に一部売場で実施、2027年2月末まで 百貨店「松屋銀座」で、米ドル建てステーブルコイン「USDC」と日本円建てステーブルコイン「JPYC」を使った店頭決済の実証実験が12月14日に開始された。ジェーシー…",
+      "url": "https://www.neweconomy.jp/posts/634540"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "松屋銀座でUSDC・JPYC決済実験、JCBやデジタルガレージら4社",
+      "summary": "デジタルガレージやJCBなど4社は14日、松屋銀座の一部売場でステーブルコインを使った店頭決済の実証実験を始めた。USDCとJPYCに対応し、訪日客を中心に2027年2月末まで決済体験や店頭業務への影響を検証する。",
+      "url": "https://coinpost.jp/?p=752089"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Base責任者、シティのステーブルコイン入金開始に言及",
+      "summary": "コインベースが開発するイーサリアムのレイヤー2「Base」の責任者ジェシー・ポラック氏が、米シティがBaseでステーブルコイン入金を始めたと投稿した。補足投稿で示したのは9月の提携拡大の発表で、シティ側に新たな公表は確認…",
+      "url": "https://coinpost.jp/?p=752008"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "アプラスポイント、円建てステーブルコインJPYSCに交換可能に",
+      "summary": "SBIグループのアプラスとSBI VCトレードは10日、アプラスポイントを円建てステーブルコインJPYSCに交換できるようにした。2,100ポイントで2,000JPYSCを受け取れ、進呈先はVCTRADEサービスの口座と…",
+      "url": "https://coinpost.jp/?p=751993"
     }
   ]
 }
