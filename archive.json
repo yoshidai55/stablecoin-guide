@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-14T17:55:04+09:00",
+  "updated": "2026-12-15T23:55:18+09:00",
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "ステーブルコイン大手テザー、ビットコインと金の下落で超過準備金が7割以上減少か",
+      "summary": "ステーブルコイン大手テザーの超過準備金（資産が負債を上回る額）は、金とビットコインを直近の急落時の安値で評価し直すと約76％減る計算になる。ブルームバーグが15日に試算し、資産は負債を上回っていると伝えた。",
+      "url": "https://coinpost.jp/?p=752323",
+      "important": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": "自民党PT、オンチェーン金融の第2次提言。国債・株式のトークン化推進へ",
+      "summary": "国債・株式の工程表策定やステーブルコインの利用拡大を要請 自民党の「次世代AI・オンチェーン金融構想プロジェクトチーム（PT）」（座長：木原誠二衆院議員）が、第2次提言を12月15日に取りまとめた。 今回の提言は、国債や…",
+      "url": "https://www.neweconomy.jp/posts/634936",
+      "important": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": "英下院財務委員会、デジタル資産に関する調査開始",
+      "summary": "ステーブルコインやトークン化、デジタルポンドの利点とリスクを検証 英下院の財務委員会（Treasury Committee）が、金融サービスにおけるデジタル資産に関する新たな調査の開始を12月14日に発表した。 同調査で…",
+      "url": "https://www.neweconomy.jp/posts/634893",
+      "important": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": "信託型ステーブルコインの一部、トラベルルール対象に 金融庁が規則案",
+      "summary": "金融庁は15日、犯罪収益移転防止法の施行規則改正案を公表した。6月成立の改正法で、受益権原簿で保有者を追えない信託型ステーブルコインがトラベルルールの対象に加わったことを受け、定義規定を整える。意見募集は2027年1月2…",
+      "url": "https://coinpost.jp/?p=752283",
+      "important": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "JBA Blockchain Award 2026、16日配信 JPYC岡部氏やCoinPost各務貴仁CEOも出演",
+      "summary": "日本ブロックチェーン協会（JBA）は16日、「JBA Blockchain Award 2026」をYouTubeでライブ配信する。電子決済手段型ステーブルコインを発行するJPYC株式会社の岡部典孝代表がスペシャルゲスト…",
+      "url": "https://coinpost.jp/?p=752250",
+      "important": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "USDC発行企業サークル、量子対策で最も機密性の高い鍵を2027年3月末までに強化",
+      "summary": "USDCを発行するサークルは14日、量子コンピュータ時代に備え、最も機密性の高い鍵を2027年3月31日までに強化する目標を発表した。業界にも同じ期限までの準備を促し、既存口座の所有を事前に記録する仕組みを今週中に始める…",
+      "url": "https://coinpost.jp/?p=752186",
+      "important": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act take…",
+      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
+    {
+      "date": "2026-12-15",
+      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+      "summary": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins thr…",
+      "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+      "summary": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading …",
+      "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
     {
       "date": "2026-12-14",
       "title": "SBI、韓国Kbankとステーブルコイン送金・決済で基本合意。JPYSC活用検証へ",
@@ -42,6 +105,20 @@
       "summary": "SBIグループのアプラスとSBI VCトレードは10日、アプラスポイントを円建てステーブルコインJPYSCに交換できるようにした。2,100ポイントで2,000JPYSCを受け取れ、進呈先はVCTRADEサービスの口座と…",
       "url": "https://coinpost.jp/?p=751993",
       "important": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction …",
+      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+      "summary": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’…",
+      "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
     },
     {
       "date": "2026-12-11",
@@ -6923,83 +7000,6 @@
       "summary": "Yield-bearing stablecoin supply fell 15% in Q2 as sUSDe and sUSDS contracted, while Treasury-backed products i…",
       "url": "https://cointelegraph.com/news/yield-bearing-stablecoins-lose-3-5-billion-q2?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": false
-    },
-    {
-      "date": "2026-07-02",
-      "title": "OFAC sanctions 134 ISIS-K crypto wallet addresses as Tether freezes funds",
-      "summary": "OFAC added 134 crypto wallet addresses linked to ISIS-K to its sanctions list, including 131 Tron addresses th…",
-      "url": "https://cointelegraph.com/news/ofac-134-isis-k-crypto-wallets-tether-freezes-131?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-01",
-      "title": "ビザやブラックロックなど140社超、新ステーブルコインOUSD立ち上げ",
-      "summary": "決済向けステーブルコインを手がけるオープン・スタンダードが30日、OUSD（オープンUSD）を発表した。ビザやブラックロック、コインベースなど140社超が参加し、準備金収益の大半をパートナーに還元する。",
-      "url": "https://coinpost.jp/?p=721192",
-      "important": false
-    },
-    {
-      "date": "2026-07-01",
-      "title": "U.S. senators seek to block foreign adversaries from AI technology in new bill",
-      "summary": "Senators Tim Scott and Bill Hagerty, who managed to push the crypto GENIUS Act into law, introduced the bill t…",
-      "url": "https://www.coindesk.com/policy/2026/06/30/u-s-senators-seek-to-block-foreign-adversaries-from-ai-technology-in-new-bill",
-      "important": true
-    },
-    {
-      "date": "2026-07-01",
-      "title": "Financial companies join forces for US dollar stablecoin, keeping reserve earnings",
-      "summary": "The project, supported by Visa, Mastercard and many crypto companies, could be in a position to challenge Teth…",
-      "url": "https://cointelegraph.com/news/financial-companies-us-dollar-payment-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-01",
-      "title": "Why OpenUSD's 'real threat' that tanked Circle stock still faces a steep uphill battle for adoption",
-      "summary": "The Stripe- and Coinbase-backed stablecoin consortium can challenge Circle's business model, but analysts say …",
-      "url": "https://www.coindesk.com/business/2026/06/30/why-the-openusd-s-real-threat-that-tanked-circle-stock-still-faces-a-steep-uphill-battle-for-adoption",
-      "important": false
-    },
-    {
-      "date": "2026-07-01",
-      "title": "Business use of stablecoins set for growth surge: Cybrid report",
-      "summary": "The majority of businesses surveyed are likely to use stablecoins within the next 12 months, while regulatory …",
-      "url": "https://cointelegraph.com/news/42-of-businesses-surveyed-use-stablecoins-for-cross-border-payments-cybrid-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-01",
-      "title": "サークル、ラッセル成長株指数の主要5指数から除外",
-      "summary": "米サークル・インターネット・グループが、ラッセル指数の半期リバランスで主要成長株指数5本の構成銘柄から除外された。同日発表の競合ステーブルコイン連合「Open USD」も株価急落の一因とされ、パッシブ資金の流出観測も浮上…",
-      "url": "https://coinpost.jp/?p=721375",
-      "important": false
-    },
-    {
-      "date": "2026-07-01",
-      "title": "ハイパー財団、USDH段階的終了対応で約10Mドルの助成金",
-      "summary": "ハイパー財団が約10Mドルの助成金 ハイパー財団（Hyper Foundation）が、米ドル連動型ステーブルコイン「USDH」の段階的終了の影響を受ける開発者に対し、総額約1,000万ドル（約16.2億円）の助成金を用…",
-      "url": "https://www.neweconomy.jp/posts/588389",
-      "important": false
-    },
-    {
-      "date": "2026-07-01",
-      "title": "台湾、仮想通貨包括規制法が成立 ステーブルコインに認可制導入",
-      "summary": "台湾の立法院は2026年6月30日、仮想通貨サービス業者を包括的に規制する新法を可決した。交換業や保管業など7業態を定義し、ステーブルコイン発行には中央銀行の同意と金管会の許可を義務付ける。不正行為には最大10年の懲役や…",
-      "url": "https://coinpost.jp/?p=721354",
-      "important": true
-    },
-    {
-      "date": "2026-07-01",
-      "title": "メタマスク、利回り得られるオールインワン金融口座「マネーアカウント」立ち上げ",
-      "summary": "仮想通貨ウォレット「メタマスク」は、独自ステーブルコインmUSD預け入れで利回りを得られる新機能「マネーアカウント」を発表。各種取引や送金などもワンストップで行える。",
-      "url": "https://coinpost.jp/?p=721281",
-      "important": false
-    },
-    {
-      "date": "2026-07-01",
-      "title": "French banking giant Crédit Agricole launches EURXT euro stablecoin",
-      "summary": "Crédit Agricole’s CACEIS launches a euro-pegged stablecoin on Ethereum with 20.02 million tokens issued, targe…",
-      "url": "https://cointelegraph.com/news/credit-agricole-eurxt-euro-stablecoin-caceis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": true
     }
   ]
 }
