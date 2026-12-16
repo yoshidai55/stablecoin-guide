@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-15T23:55:18+09:00",
+  "updated": "2026-12-16T18:07:58+09:00",
   "items": [
     {
-      "date": "2026-12-15",
-      "title": "ステーブルコイン大手テザー、ビットコインと金の下落で超過準備金が7割以上減少か",
-      "summary": "ステーブルコイン大手テザーの超過準備金（資産が負債を上回る額）は、金とビットコインを直近の急落時の安値で評価し直すと約76％減る計算になる。ブルームバーグが15日に試算し、資産は負債を上回っていると伝えた。",
-      "url": "https://coinpost.jp/?p=752323"
+      "date": "2026-12-16",
+      "title": "英中銀、システミック・ステーブルコインの最終規則を公表、発行上限400億ポンドを維持",
+      "summary": "英中銀がステーブルコインの最終規則を公表 イングランド銀行（BoE：英中央銀行）が、システム上重要なポンド建てステーブルコインの発行体に関する最終政策文書および行動規範（Code of Practice）を12月15日に…",
+      "url": "https://www.neweconomy.jp/posts/635307"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "英中銀、ポンド建てステーブルコイン規則を最終化 発行上限約8.3兆円",
+      "summary": "英中銀は15日、ポンド建てシステミック・ステーブルコインの最終規則を公表した。1銘柄あたり400億ポンドの発行上限を維持し、裏付け資産の30％以上を無利息の中銀預金で保有、償還は24時間以内と定めた。規範の正式制定は立法…",
+      "url": "https://coinpost.jp/?p=752462"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "サークル、重要な暗号鍵の耐量子化を2027年3月末までに目指す",
+      "summary": "エコシステム全体に耐量子対応を呼びかけ 米ドル建てステーブルコイン「USDC」を発行するサークル（Circle）が、同社の最も重要な暗号鍵を2027年3月31日までに耐量子化する目標を12月14日に発表した。また、同社は…",
+      "url": "https://www.neweconomy.jp/posts/635237"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Bank of England lays out final terms for sterling stablecoins",
+      "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restr…",
+      "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+      "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of…",
+      "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "date": "2026-12-15",
-      "title": "自民党PT、オンチェーン金融の第2次提言。国債・株式のトークン化推進へ",
-      "summary": "国債・株式の工程表策定やステーブルコインの利用拡大を要請 自民党の「次世代AI・オンチェーン金融構想プロジェクトチーム（PT）」（座長：木原誠二衆院議員）が、第2次提言を12月15日に取りまとめた。 今回の提言は、国債や…",
-      "url": "https://www.neweconomy.jp/posts/634936"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "英下院財務委員会、デジタル資産に関する調査開始",
-      "summary": "ステーブルコインやトークン化、デジタルポンドの利点とリスクを検証 英下院の財務委員会（Treasury Committee）が、金融サービスにおけるデジタル資産に関する新たな調査の開始を12月14日に発表した。 同調査で…",
-      "url": "https://www.neweconomy.jp/posts/634893"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "信託型ステーブルコインの一部、トラベルルール対象に 金融庁が規則案",
-      "summary": "金融庁は15日、犯罪収益移転防止法の施行規則改正案を公表した。6月成立の改正法で、受益権原簿で保有者を追えない信託型ステーブルコインがトラベルルールの対象に加わったことを受け、定義規定を整える。意見募集は2027年1月2…",
-      "url": "https://coinpost.jp/?p=752283"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "JBA Blockchain Award 2026、16日配信 JPYC岡部氏やCoinPost各務貴仁CEOも出演",
-      "summary": "日本ブロックチェーン協会（JBA）は16日、「JBA Blockchain Award 2026」をYouTubeでライブ配信する。電子決済手段型ステーブルコインを発行するJPYC株式会社の岡部典孝代表がスペシャルゲスト…",
-      "url": "https://coinpost.jp/?p=752250"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "USDC発行企業サークル、量子対策で最も機密性の高い鍵を2027年3月末までに強化",
-      "summary": "USDCを発行するサークルは14日、量子コンピュータ時代に備え、最も機密性の高い鍵を2027年3月31日までに強化する目標を発表した。業界にも同じ期限までの準備を促し、既存口座の所有を事前に記録する仕組みを今週中に始める…",
-      "url": "https://coinpost.jp/?p=752186"
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act take…",
+      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }
