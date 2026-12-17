@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-16T18:07:58+09:00",
+  "updated": "2026-12-17T10:18:59+09:00",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "トランプ一族の仮想通貨関連の3資産、26年は評価額が88％減で約876億円に＝CNBC",
+      "summary": "CNBCは、米トランプ大統領一家の中核となる仮想通貨関連の3つの資産の評価額が、26年初めと比較して12月8日時点で88％減少したと報じた。ステーブルコインUSD1の循環供給量が減少したことも指摘した。",
+      "url": "https://coinpost.jp/?p=752531"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "【12/16話題】イーサリアムのグラムステルダムがHoodiで稼働、英中銀がシステミック・ステーブルコインの最終規則を公表など（音声ニュース）",
+      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
+      "url": "https://www.neweconomy.jp/posts/635315"
+    },
     {
       "date": "2026-12-16",
       "title": "英中銀、システミック・ステーブルコインの最終規則を公表、発行上限400億ポンドを維持",
@@ -15,12 +27,6 @@
     },
     {
       "date": "2026-12-16",
-      "title": "サークル、重要な暗号鍵の耐量子化を2027年3月末までに目指す",
-      "summary": "エコシステム全体に耐量子対応を呼びかけ 米ドル建てステーブルコイン「USDC」を発行するサークル（Circle）が、同社の最も重要な暗号鍵を2027年3月31日までに耐量子化する目標を12月14日に発表した。また、同社は…",
-      "url": "https://www.neweconomy.jp/posts/635237"
-    },
-    {
-      "date": "2026-12-16",
       "title": "Bank of England lays out final terms for sterling stablecoins",
       "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restr…",
       "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -30,12 +36,6 @@
       "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
       "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of…",
       "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "US regulator kicks off stablecoin licensing under new federal rules",
-      "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act take…",
-      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }

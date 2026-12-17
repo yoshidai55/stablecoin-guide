@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-16T18:07:58+09:00",
+  "updated": "2026-12-17T10:18:59+09:00",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "トランプ一族の仮想通貨関連の3資産、26年は評価額が88％減で約876億円に＝CNBC",
+      "summary": "CNBCは、米トランプ大統領一家の中核となる仮想通貨関連の3つの資産の評価額が、26年初めと比較して12月8日時点で88％減少したと報じた。ステーブルコインUSD1の循環供給量が減少したことも指摘した。",
+      "url": "https://coinpost.jp/?p=752531",
+      "important": false
+    },
     {
       "date": "2026-12-16",
       "title": "英中銀、システミック・ステーブルコインの最終規則を公表、発行上限400億ポンドを維持",
@@ -34,6 +41,13 @@
       "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
       "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of…",
       "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
+    {
+      "date": "2026-12-16",
+      "title": "【12/16話題】イーサリアムのグラムステルダムがHoodiで稼働、英中銀がシステミック・ステーブルコインの最終規則を公表など（音声ニュース）",
+      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
+      "url": "https://www.neweconomy.jp/posts/635315",
       "important": false
     },
     {
@@ -6986,20 +7000,6 @@
       "summary": "The investment bank said new competition from the Stripe- and Coinbase-backed stablecoin consortium could pres…",
       "url": "https://www.coindesk.com/markets/2026/07/01/jefferies-warns-against-buying-the-dip-in-circle-as-open-usd-raises-new-competition-fears",
       "important": true
-    },
-    {
-      "date": "2026-07-02",
-      "title": "台湾、「虚擬資産服務法」が立法院で可決。ステーブルコイン発行制度など包括規制を整備",
-      "summary": "暗号資産事業者への包括的規制枠組み法制化へ 台湾の金融監督管理委員会（金管会）が、立法院本会議において「虚擬資産服務法（Virtual Asset Service Act）」案が三読（法案の最終可決手続き）を経て可決され…",
-      "url": "https://www.neweconomy.jp/posts/588698",
-      "important": true
-    },
-    {
-      "date": "2026-07-02",
-      "title": "オープンスタンダード、Visaやストライプら140社超参画のステーブルコイン「Open USD」提供へ",
-      "summary": "140社超が共同ガバナンス型ステーブルコインを発表 独立企業オープン・スタンダード（Open Standard）が、140社超の企業が利用に署名した共同ガバナンス型ステーブルコイン「オープンUSD（Open USD：OU…",
-      "url": "https://www.neweconomy.jp/posts/588646",
-      "important": false
     }
   ]
 }
