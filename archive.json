@@ -1,11 +1,53 @@
 {
-  "updated": "2026-12-17T10:18:59+09:00",
+  "updated": "2026-12-18T08:24:44+09:00",
   "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Japan’s megabanks near stablecoin trading approval: Report",
+      "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transaction…",
+      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers…",
+      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
     {
       "date": "2026-12-17",
       "title": "トランプ一族の仮想通貨関連の3資産、26年は評価額が88％減で約876億円に＝CNBC",
       "summary": "CNBCは、米トランプ大統領一家の中核となる仮想通貨関連の3つの資産の評価額が、26年初めと比較して12月8日時点で88％減少したと報じた。ステーブルコインUSD1の循環供給量が減少したことも指摘した。",
       "url": "https://coinpost.jp/?p=752531",
+      "important": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": "HashPort Wallet、ソラナ対応開始。SOLステーキングやUSDCレンディングも",
+      "summary": "50銘柄に対応、ネットワーク手数料は一定範囲まで負担 ハッシュポート（HashPort）が、同社提供のウォレットアプリ「ハッシュポートウォレット（HashPort Wallet）」で、ソラナ（Solana）への対応を12…",
+      "url": "https://www.neweconomy.jp/posts/635464",
+      "important": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": "円建てDeFi「JPY DeFi」、Colosseum主催のハッカソンでTop 20に入賞",
+      "summary": "JPY DeFiがColosseum主催のハッカソンで入賞 円建てのDeFi（分散型金融）プロトコル「JPY DeFi」が、ハッカソン「クリプト・ワールズ・フェア（Crypto World’s Fair）」において「To…",
+      "url": "https://www.neweconomy.jp/posts/635435",
+      "important": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": "X Money、全米ユーザーへの提供を正式発表 仮想通貨は未対応",
+      "summary": "X Moneyは16日、条件を満たす米国の全ユーザーが利用できると公式に発表した。有料プランへの加入は不要で、今回は全面提供の公式告知となる。ユーザー間の送金は無料でVisaデビットカードも使えるが、仮想通貨やステーブル…",
+      "url": "https://coinpost.jp/?p=752580",
+      "important": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": "コインベース、ポケモンカードの開封サービス開始 USDCで購入",
+      "summary": "米コインベースは16日、アプリでパックを開封して鑑定済みの実物ポケモンカードを引けるサービス「Coinbase Collect」を開始した。代金はステーブルコインUSDCで支払い、抽選の証明はオンチェーンで公開する。引い…",
+      "url": "https://coinpost.jp/?p=752569",
       "important": false
     },
     {
@@ -6958,48 +7000,6 @@
       "summary": "Credit Agricoleがユーロ建てステーブルコイン提供開始 仏金融大手クレディ・アグリコル（Credit Agricole）が、ユーロ建てステーブルコイン「ユーロエクスチェンジトークン（EURO eXchange…",
       "url": "https://www.neweconomy.jp/posts/589161",
       "important": false
-    },
-    {
-      "date": "2026-07-03",
-      "title": "スタンダードチャータード、USDC発行・償還へのアクセス提供開始。G-SIB初",
-      "summary": "G-SIB初、USDC発行 償還への統合アクセス提供 ・英大手銀行スタンダードチャータード（Standard Chartered）が、USDC発行体のサークル・インターネット・グループ（Circle Internet G…",
-      "url": "https://www.neweconomy.jp/posts/589156",
-      "important": false
-    },
-    {
-      "date": "2026-07-03",
-      "title": "IMF、トークン化で金融の構造変化 政策次第で強化も分断も",
-      "summary": "IMFのアドリアン金融顧問兼MCM局長は7月2日、トークン化が金融システムの構造を変えると分析するブログを公開。トークン化銀行預金・ステーブルコイン・トークン化準備金という3類型の決済資産の特性と、政策選択が強化・分断を…",
-      "url": "https://coinpost.jp/?p=721904",
-      "important": false
-    },
-    {
-      "date": "2026-07-03",
-      "title": "ロシア、対外貿易での仮想通貨決済を正式解禁 7月1日施行",
-      "summary": "ロシアは7月1日、ビットコインとステーブルコインを対外貿易決済に正式解禁した。認可プラットフォーム8社経由に限定され、中国・インド・トルコとの取引が主な対象。国内決済は引き続きルーブル専用となる。",
-      "url": "https://coinpost.jp/?p=721880",
-      "important": true
-    },
-    {
-      "date": "2026-07-03",
-      "title": "India's central bank revives push to isolate banks from crypto: Report",
-      "summary": "The Indian central bank reportedly urged lawmakers to keep banks insulated from crypto and private stablecoins…",
-      "url": "https://cointelegraph.com/news/rbi-crypto-containment-india-policy-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": true
-    },
-    {
-      "date": "2026-07-02",
-      "title": "Tradeweb executes real-time tokenized US Treasury transaction on Canton Network",
-      "summary": "Franklin Templeton transferred a tokenized US Treasury to Virtu Financial in what Tradeweb said was the first …",
-      "url": "https://cointelegraph.com/news/tradeweb-executes-real-time-tokenized-us-treasury-transaction-on-canton-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-02",
-      "title": "Jefferies warns against buying the dip in Circle as Open USD raises new competition fears",
-      "summary": "The investment bank said new competition from the Stripe- and Coinbase-backed stablecoin consortium could pres…",
-      "url": "https://www.coindesk.com/markets/2026/07/01/jefferies-warns-against-buying-the-dip-in-circle-as-open-usd-raises-new-competition-fears",
-      "important": true
     }
   ]
 }

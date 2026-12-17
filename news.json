@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-17T10:18:59+09:00",
+  "updated": "2026-12-18T08:24:44+09:00",
   "items": [
     {
       "date": "2026-12-17",
-      "title": "トランプ一族の仮想通貨関連の3資産、26年は評価額が88％減で約876億円に＝CNBC",
-      "summary": "CNBCは、米トランプ大統領一家の中核となる仮想通貨関連の3つの資産の評価額が、26年初めと比較して12月8日時点で88％減少したと報じた。ステーブルコインUSD1の循環供給量が減少したことも指摘した。",
-      "url": "https://coinpost.jp/?p=752531"
+      "title": "HashPort Wallet、ソラナ対応開始。SOLステーキングやUSDCレンディングも",
+      "summary": "50銘柄に対応、ネットワーク手数料は一定範囲まで負担 ハッシュポート（HashPort）が、同社提供のウォレットアプリ「ハッシュポートウォレット（HashPort Wallet）」で、ソラナ（Solana）への対応を12…",
+      "url": "https://www.neweconomy.jp/posts/635464"
     },
     {
-      "date": "2026-12-16",
-      "title": "【12/16話題】イーサリアムのグラムステルダムがHoodiで稼働、英中銀がシステミック・ステーブルコインの最終規則を公表など（音声ニュース）",
-      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
-      "url": "https://www.neweconomy.jp/posts/635315"
+      "date": "2026-12-17",
+      "title": "円建てDeFi「JPY DeFi」、Colosseum主催のハッカソンでTop 20に入賞",
+      "summary": "JPY DeFiがColosseum主催のハッカソンで入賞 円建てのDeFi（分散型金融）プロトコル「JPY DeFi」が、ハッカソン「クリプト・ワールズ・フェア（Crypto World’s Fair）」において「To…",
+      "url": "https://www.neweconomy.jp/posts/635435"
     },
     {
-      "date": "2026-12-16",
-      "title": "英中銀、システミック・ステーブルコインの最終規則を公表、発行上限400億ポンドを維持",
-      "summary": "英中銀がステーブルコインの最終規則を公表 イングランド銀行（BoE：英中央銀行）が、システム上重要なポンド建てステーブルコインの発行体に関する最終政策文書および行動規範（Code of Practice）を12月15日に…",
-      "url": "https://www.neweconomy.jp/posts/635307"
+      "date": "2026-12-17",
+      "title": "X Money、全米ユーザーへの提供を正式発表 仮想通貨は未対応",
+      "summary": "X Moneyは16日、条件を満たす米国の全ユーザーが利用できると公式に発表した。有料プランへの加入は不要で、今回は全面提供の公式告知となる。ユーザー間の送金は無料でVisaデビットカードも使えるが、仮想通貨やステーブル…",
+      "url": "https://coinpost.jp/?p=752580"
     },
     {
-      "date": "2026-12-16",
-      "title": "英中銀、ポンド建てステーブルコイン規則を最終化 発行上限約8.3兆円",
-      "summary": "英中銀は15日、ポンド建てシステミック・ステーブルコインの最終規則を公表した。1銘柄あたり400億ポンドの発行上限を維持し、裏付け資産の30％以上を無利息の中銀預金で保有、償還は24時間以内と定めた。規範の正式制定は立法…",
-      "url": "https://coinpost.jp/?p=752462"
+      "date": "2026-12-17",
+      "title": "コインベース、ポケモンカードの開封サービス開始 USDCで購入",
+      "summary": "米コインベースは16日、アプリでパックを開封して鑑定済みの実物ポケモンカードを引けるサービス「Coinbase Collect」を開始した。代金はステーブルコインUSDCで支払い、抽選の証明はオンチェーンで公開する。引い…",
+      "url": "https://coinpost.jp/?p=752569"
     },
     {
-      "date": "2026-12-16",
-      "title": "Bank of England lays out final terms for sterling stablecoins",
-      "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restr…",
-      "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "date": "2026-12-18",
+      "title": "Japan’s megabanks near stablecoin trading approval: Report",
+      "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transaction…",
+      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "date": "2026-12-16",
-      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-      "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of…",
-      "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "date": "2026-12-18",
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers…",
+      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }
