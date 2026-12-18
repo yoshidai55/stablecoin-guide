@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-18T08:24:44+09:00",
+  "updated": "2026-12-19T08:25:09+09:00",
   "items": [
     {
-      "date": "2026-12-17",
-      "title": "HashPort Wallet、ソラナ対応開始。SOLステーキングやUSDCレンディングも",
-      "summary": "50銘柄に対応、ネットワーク手数料は一定範囲まで負担 ハッシュポート（HashPort）が、同社提供のウォレットアプリ「ハッシュポートウォレット（HashPort Wallet）」で、ソラナ（Solana）への対応を12…",
-      "url": "https://www.neweconomy.jp/posts/635464"
+      "date": "2026-12-18",
+      "title": "2027年度税制改正大綱を決定、信託型ステーブルコインの法定調書を提出不要に",
+      "summary": "与党が18日に決定した2027年度税制改正大綱で、信託型ステーブルコインの受益者別調書などを提出不要とする措置が示された。口座内限定のJPYSCのパブリックチェーン流通や、3メガバンクの共同発行計画への影響を整理する。",
+      "url": "https://coinpost.jp/?p=752765"
     },
     {
-      "date": "2026-12-17",
-      "title": "円建てDeFi「JPY DeFi」、Colosseum主催のハッカソンでTop 20に入賞",
-      "summary": "JPY DeFiがColosseum主催のハッカソンで入賞 円建てのDeFi（分散型金融）プロトコル「JPY DeFi」が、ハッカソン「クリプト・ワールズ・フェア（Crypto World’s Fair）」において「To…",
-      "url": "https://www.neweconomy.jp/posts/635435"
+      "date": "2026-12-18",
+      "title": "サークル、量子リスクに備えウォレットの所有を事前記録できる仕組みを公開",
+      "summary": "USDC発行のサークルは18日、量子コンピュータでウォレットの署名が破られる事態に備え、ウォレットのアドレスと量子コンピュータに耐える鍵を紐づけて記録する「PQ Registry」を始めた。資産を移さず登録できるが、資金…",
+      "url": "https://coinpost.jp/?p=752736"
     },
     {
-      "date": "2026-12-17",
-      "title": "X Money、全米ユーザーへの提供を正式発表 仮想通貨は未対応",
-      "summary": "X Moneyは16日、条件を満たす米国の全ユーザーが利用できると公式に発表した。有料プランへの加入は不要で、今回は全面提供の公式告知となる。ユーザー間の送金は無料でVisaデビットカードも使えるが、仮想通貨やステーブル…",
-      "url": "https://coinpost.jp/?p=752580"
+      "date": "2026-12-19",
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodi…",
+      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "date": "2026-12-17",
-      "title": "コインベース、ポケモンカードの開封サービス開始 USDCで購入",
-      "summary": "米コインベースは16日、アプリでパックを開封して鑑定済みの実物ポケモンカードを引けるサービス「Coinbase Collect」を開始した。代金はステーブルコインUSDCで支払い、抽選の証明はオンチェーンで公開する。引い…",
-      "url": "https://coinpost.jp/?p=752569"
+      "date": "2026-12-18",
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month…",
+      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "date": "2026-12-18",
