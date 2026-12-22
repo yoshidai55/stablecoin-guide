@@ -1,29 +1,23 @@
 {
-  "updated": "2026-12-21T08:09:41+09:00",
+  "updated": "2026-12-22T10:59:00+09:00",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "UBS、ステーブルコイン準備金向けファンドを立ち上げ。2027年初めにトークン化受益権も",
+      "summary": "ジーニアス法に対応したMMFを提供 スイスの金融大手UBSの資産運用部門UBSアセットマネジメント（UBS Asset Management）が、機関投資家向けのマネーマーケットファンド（MMF）「UBSリキッド・リザー…",
+      "url": "https://www.neweconomy.jp/posts/636014"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand i…",
+      "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
     {
       "date": "2026-12-19",
       "title": "French Parliament passes 2027 budget without stablecoin swap tax",
       "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodi…",
       "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month…",
-      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Japan’s megabanks near stablecoin trading approval: Report",
-      "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transaction…",
-      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers…",
-      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }

@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T08:25:09+09:00",
+  "updated": "2026-12-22T10:59:00+09:00",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "UBS、ステーブルコイン準備金向けファンドを立ち上げ。2027年初めにトークン化受益権も",
+      "summary": "ジーニアス法に対応したMMFを提供 スイスの金融大手UBSの資産運用部門UBSアセットマネジメント（UBS Asset Management）が、機関投資家向けのマネーマーケットファンド（MMF）「UBSリキッド・リザー…",
+      "url": "https://www.neweconomy.jp/posts/636014",
+      "important": false
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand i…",
+      "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
     {
       "date": "2026-12-19",
       "title": "French Parliament passes 2027 budget without stablecoin swap tax",
@@ -6986,20 +7000,6 @@
       "summary": "ドルステーブルコインOUSDのコンソーシアムにパートナーとして名前が掲載されたサムスン電子や新韓フィナンシャルグループなど韓国企業の多くが、正式な合意なしに掲載されたと表明し困惑していると報じられた。",
       "url": "https://coinpost.jp/?p=722061",
       "important": false
-    },
-    {
-      "date": "2026-07-04",
-      "title": "This sanctioned Russian stablecoin claims it processes billions, but blockchain analysts disagree",
-      "summary": "A7A5 claims crypto data providers understate its trading activity, while blockchain analytics firms say the ru…",
-      "url": "https://www.coindesk.com/business/2026/07/03/this-sanctioned-russian-stablecoin-claims-it-processes-billions-but-blockchain-analysts-disagree",
-      "important": false
-    },
-    {
-      "date": "2026-07-04",
-      "title": "Crypto Biz: Bitcoin maximalism meets the realities of capital markets",
-      "summary": "Strategy authorizes Bitcoin sales, Open USD takes on USDT and USDC, Fidelity defends Bitcoin security and cryp…",
-      "url": "https://cointelegraph.com/news/crypto-biz-bitcoin-maximalism-meets-capital-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": true
     }
   ]
 }
