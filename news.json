@@ -1,23 +1,35 @@
 {
-  "updated": "2026-12-22T10:59:00+09:00",
+  "updated": "2026-12-23T09:12:50+09:00",
   "items": [
     {
-      "date": "2026-12-21",
-      "title": "UBS、ステーブルコイン準備金向けファンドを立ち上げ。2027年初めにトークン化受益権も",
-      "summary": "ジーニアス法に対応したMMFを提供 スイスの金融大手UBSの資産運用部門UBSアセットマネジメント（UBS Asset Management）が、機関投資家向けのマネーマーケットファンド（MMF）「UBSリキッド・リザー…",
-      "url": "https://www.neweconomy.jp/posts/636014"
+      "date": "2026-12-22",
+      "title": "ステーブルコイン時価総額、5月比で約4.8兆円減 流出続く＝アナリスト",
+      "summary": "クリプトクアントのアナリスト、ダークフォスト氏は22日、ステーブルコインの時価総額が約2,800億ドルから約2,500億ドルに縮小したと指摘した。5月以降の推移と、ディファイラマの集計で見たUSDT・USDCの増減を伝え…",
+      "url": "https://coinpost.jp/?p=753167"
     },
     {
-      "date": "2026-12-21",
-      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-      "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand i…",
-      "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "date": "2026-12-22",
+      "title": "韓国ビットマックス、保有ビットコイン全量売却へ USDTに転換",
+      "summary": "韓国上場のビットマックスが、保有する551.5BTCを全量売却し、USDTに転換すると公示した。売却予定額は約42.4億円で、取得原価の約半分にとどまる。3月の売却観測否定からの経緯と、同時に発表した増資や買収の内容を伝…",
+      "url": "https://coinpost.jp/?p=753142"
     },
     {
-      "date": "2026-12-19",
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodi…",
-      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "date": "2026-12-23",
+      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reser…",
+      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to dev…",
+      "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term …",
+      "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }
