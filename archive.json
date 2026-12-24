@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:59:44+09:00",
+  "updated": "2026-12-25T08:57:50+09:00",
   "items": [
     {
       "date": "2026-12-24",
@@ -14,6 +14,41 @@
       "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January …",
       "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": true
+    },
+    {
+      "date": "2026-12-24",
+      "title": "ロシア最大手銀スベルバンク、アプリでビットコインとイーサリアムの売買開始",
+      "summary": "ロシア最大手銀行スベルバンクは24日、銀行アプリでビットコイン（BTC）とイーサリアム（ETH）の売買を全顧客に開放したと発表。ウォレット開設の申請は4万件を超えた。USDTの追加時期や、一般投資家に課される年間購入上限…",
+      "url": "https://coinpost.jp/?p=753602",
+      "important": false
+    },
+    {
+      "date": "2026-12-24",
+      "title": "米通貨監督庁、ステーブルコイン運営資金要件の見直しを検討 個別調整も",
+      "summary": "米通貨監督庁（OCC）は、ステーブルコイン発行者に総費用12カ月分の資産確保を求める運営資金要件の見直しを検討する。ジーニアス法の施行を前に、認可申請者からの個別の変更要請も受け付ける。",
+      "url": "https://coinpost.jp/?p=753524",
+      "important": true
+    },
+    {
+      "date": "2026-12-24",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators…",
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments …",
+      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
     },
     {
       "date": "2026-12-23",
@@ -6965,41 +7000,6 @@
       "summary": "As Wall Street banks adopt digital currencies for faster settlements, overall trading volume spiked 63% in jus…",
       "url": "https://www.coindesk.com/business/2026/07/06/circle-s-usdc-is-leaving-tether-behind-in-the-stablecoin-volume-race",
       "important": true
-    },
-    {
-      "date": "2026-07-07",
-      "title": "日本初、「JPYC」での自動販売機決済を実証実験。INSPAY主導で",
-      "summary": "京都の自動販売機でJPYC決済の実証実験 日本円ステーブルコイン「JPYC」を活用した自動販売機決済の実証実験が7月1日より開始した。同実証実験を行う、Web3決済インフラを構築するテクノロジー企業インスペイ（INSPA…",
-      "url": "https://www.neweconomy.jp/posts/590130",
-      "important": true
-    },
-    {
-      "date": "2026-07-07",
-      "title": "ネットスターズがカントン財団とMOU、Web3決済普及に向け",
-      "summary": "ネットスターズとカントン財団がMOU マルチキャッシュレス決済ソリューション「スターペイ（StarPay）」提供のネットスターズが、カントン財団（Canton Foundation）と、ステーブルコインをはじめとするWe…",
-      "url": "https://www.neweconomy.jp/posts/590121",
-      "important": false
-    },
-    {
-      "date": "2026-07-07",
-      "title": "OKX、ベネズエラ地震支援で対象ユーザーに20USDT付与",
-      "summary": "OKXがベネズエラ地震支援で20USDT付与 暗号資産（仮想通貨）取引所OKXのラテンアメリカ部門が、ベネズエラで発生した地震の被災地域を支援するため、対象ユーザーに米ドル建てステーブルコイン「USDT」を20USDT（…",
-      "url": "https://www.neweconomy.jp/posts/590110",
-      "important": false
-    },
-    {
-      "date": "2026-07-07",
-      "title": "Vanguard opens search for digital assets leader in sign of evolving crypto strategy",
-      "summary": "The new role would oversee tokenization, stablecoins and blockchain initiatives as Vanguard reassesses digital…",
-      "url": "https://www.coindesk.com/markets/2026/07/07/vanguard-opens-search-for-digital-assets-leader-in-sign-of-evolving-crypto-strategy",
-      "important": false
-    },
-    {
-      "date": "2026-07-07",
-      "title": "Former Tether investment chief is looking to sell part of his stake in the stablecoin giant: Bloomberg",
-      "summary": "Richard Heathcote is reportedly working with PJT Partners to find a buyer for a small part of his 1.26% holdin…",
-      "url": "https://www.coindesk.com/business/2026/07/07/former-tether-investment-chief-is-looking-to-sell-part-of-his-stake-in-the-stablecoin-giant-bloomberg",
-      "important": false
     }
   ]
 }

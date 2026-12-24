@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-24T08:59:44+09:00",
+  "updated": "2026-12-25T08:57:50+09:00",
   "items": [
     {
       "date": "2026-12-24",
-      "title": "USDTなど80銘柄のERC-20トークンの管理者鍵に量子リスク、プロジェクト・イレブンが分析ツール発表",
-      "summary": "プロジェクト・イレブンは、仮想通貨イーサリアムの規格ERC-20で発行されるトークンのAI・量子リスクを調べることができるツールを発表。初期分析の結果も説明した。",
-      "url": "https://coinpost.jp/?p=753442"
+      "title": "ロシア最大手銀スベルバンク、アプリでビットコインとイーサリアムの売買開始",
+      "summary": "ロシア最大手銀行スベルバンクは24日、銀行アプリでビットコイン（BTC）とイーサリアム（ETH）の売買を全顧客に開放したと発表。ウォレット開設の申請は4万件を超えた。USDTの追加時期や、一般投資家に課される年間購入上限…",
+      "url": "https://coinpost.jp/?p=753602"
     },
     {
-      "date": "2026-12-23",
-      "title": "【12/23話題】JPYCがシリーズB累計約66億円に、アセマネOneがオンドと日本株ETFをトークン化へ、アンソロピックが耐量子研究ノート公開など（音声ニュース）",
-      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
-      "url": "https://www.neweconomy.jp/posts/636655"
+      "date": "2026-12-24",
+      "title": "米通貨監督庁、ステーブルコイン運営資金要件の見直しを検討 個別調整も",
+      "summary": "米通貨監督庁（OCC）は、ステーブルコイン発行者に総費用12カ月分の資産確保を求める運営資金要件の見直しを検討する。ジーニアス法の施行を前に、認可申請者からの個別の変更要請も受け付ける。",
+      "url": "https://coinpost.jp/?p=753524"
     },
     {
-      "date": "2026-12-23",
-      "title": "米サークル、Variationalと3億ドル規模の提携。「Omni」がArcへ移行",
-      "summary": "個人・機関投資家向けのデリバティブ取引をArc上で展開へ 米ドル建てステーブルコイン「USDC」を発行する米サークル（Circle）が、オンチェーンのデリバティブ（金融派生商品）取引基盤を開発するバリエーショナル・リサー…",
-      "url": "https://www.neweconomy.jp/posts/636638"
+      "date": "2026-12-24",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators…",
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "date": "2026-12-23",
-      "title": "ストライプ傘下ブリッジ、米OCCから連邦信託銀行の最終承認取得",
-      "summary": "ステーブルコイン発行業務を今後数週間で新銀行へ移管 米決済大手ストライプ（Stripe）傘下のステーブルコイン基盤企業ブリッジ（Bridge）が、子会社によるナショナルトラスト（連邦信託）銀行としての営業について、米通貨…",
-      "url": "https://www.neweconomy.jp/posts/636615"
+      "date": "2026-12-24",
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments …",
+      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "date": "2026-12-24",
       "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
       "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January …",
       "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reser…",
-      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }
