@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-25T08:57:50+09:00",
+  "updated": "2026-12-26T08:45:22+09:00",
   "items": [
+    {
+      "date": "2026-12-26",
+      "title": "SBI、海外投資家が24時間取引できる円建てMMFをブロックチェーン上で提供へ",
+      "summary": "SBIグローバルアセットマネジメントは、円建てMMFをトークン化した「JYM」を2027年1月15日からシンガポールで提供する予定だ。海外の適格投資家が24時間365日取引でき、円建てステーブルコインJPYSCでの決済も…",
+      "url": "https://coinpost.jp/?p=753901",
+      "important": false
+    },
+    {
+      "date": "2026-12-26",
+      "title": "政府、暗号資産ETFをNISA成長投資枠から除外する税制改正大綱を閣議決定",
+      "summary": "政府は25日、暗号資産ETFをNISA成長投資枠から除外する2027年度税制改正大綱を閣議決定した。信託型ステーブルコインの調書提出は不要となり、海外金融機関が受け取る証拠金利子の非課税特例には一定の暗号資産デリバティブ…",
+      "url": "https://coinpost.jp/?p=753902",
+      "important": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "【12/25話題】SBIらのJPYSCが1/6から入出庫対応へ、バーチャルオフィスの1SBCが利用料のJPYC払い導入へ、経産省がサカナAIを最大220億円支援へなど（音声ニュース）",
+      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
+      "url": "https://www.neweconomy.jp/posts/637170",
+      "important": true
+    },
+    {
+      "date": "2026-12-25",
+      "title": "ユーテクソ、ビットコインでブリッジ版USDTを発行。取引所での入出金対応も予定＝報道",
+      "summary": "RGBプロトコルを活用 ビットコイン（Bitcoin）向けのステーブルコイン決済基盤を開発するユーテクソ（UTEXO）が、米ドル建てステーブルコイン「USDT」のブリッジ版となるRGB資産をビットコインのメインネットで発…",
+      "url": "https://www.neweconomy.jp/posts/637189",
+      "important": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "JPYSC、1月6日にイーサリアム上で流通開始 税制大綱決定受け",
+      "summary": "SBIグループの信託型円建てステーブルコイン「JPYSC」が2027年1月6日、イーサリアム上で流通を始める。税制改正大綱の閣議決定を受けた対応で、発行残高は325億円。入出庫の条件やトークン化MMFとの連携計画をまとめ…",
+      "url": "https://coinpost.jp/?p=753797",
+      "important": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "SBIらの円建てステーブルコイン「JPYSC」、来年1/6から外部ウォレットとの入出庫に対応へ",
+      "summary": "SBI VCトレードで外部ウォレットとの入出庫が可能に SBIホールディングス、SBI新生銀行、SBI新生信託銀行、SBI VCトレード、スターテイルグループ（Startale Group）が、円建てステーブルコイン「ジ…",
+      "url": "https://www.neweconomy.jp/posts/637149",
+      "important": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "スタークウェアCEO、スタークネットの2027年予測を公開 耐量子L1立ち上げ予定",
+      "summary": "スタークウェアのエリ・ベン＝サッソンCEOがスタークネットについて2027年の予測を投稿した。ハッシュ暗号の採用、RWAとステーブルコインの追加などを挙げている。",
+      "url": "https://coinpost.jp/?p=753725",
+      "important": false
+    },
     {
       "date": "2026-12-24",
       "title": "USDTなど80銘柄のERC-20トークンの管理者鍵に量子リスク、プロジェクト・イレブンが分析ツール発表",
@@ -6951,55 +7000,6 @@
       "summary": "Bitcoin MagazineがUTEXOの取り組みを紹介 米ドル建てステーブルコイン「USDT」発行企業のテザー（Tether）が、ビットコイン（Bitcoin）でネイティブUSDTの提供を準備していると、米暗号資産…",
       "url": "https://www.neweconomy.jp/posts/590450",
       "important": false
-    },
-    {
-      "date": "2026-07-08",
-      "title": "O2Pay、7月WebX2026に参加へ 6月はアジア3カ国を歴訪",
-      "summary": "ステーブルコイン決済インフラを手がけるO2Payが6月、東京でのシェアリングセッションを皮切りに、マカオ・マニラなど3カ国のイベントに参加。バイナンスAMA登壇に続き、7月のWebX2026参加も予定している。",
-      "url": "https://coinpost.jp/?p=722830",
-      "important": false
-    },
-    {
-      "date": "2026-07-08",
-      "title": "欧州議会、DeFi・ステーキング・NFTへのMiCA適用検討を欧州委員会に要請",
-      "summary": "欧州議会が仮想通貨に関する方針文書を採択。DeFIやステーキング、レンディングなどへのMiCA適用評価を欧州委員会に求めた。ユーロ建てステーブルコインに前向きな姿勢も示す。",
-      "url": "https://coinpost.jp/?p=722818",
-      "important": true
-    },
-    {
-      "date": "2026-07-08",
-      "title": "Kazakhstan president signs decree to accelerate crypto adoption",
-      "summary": "Kazakhstan targets gas-powered electricity for mining, income tax exemptions for regulated crypto transactions…",
-      "url": "https://cointelegraph.com/news/kazakhstan-president-decree-accelerate-crypto-adoption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-08",
-      "title": "Mobile app Toss and blockchain Optimism to conduct Korean won stablecoin POC: report",
-      "summary": "Toss has reportedly partnered with Optimism and Sunnyside Labs for a proof of concept on the feasibility of a …",
-      "url": "https://cointelegraph.com/news/south-korea-toss-partners-optimism-won-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-08",
-      "title": "Base to activate B20 standard for stablecoins, RWAs and other tokens",
-      "summary": "Base is scheduled to activate its B20 token standard on Wednesday at 6 pm UTC, allowing developers to begin cr…",
-      "url": "https://cointelegraph.com/news/base-to-activate-b20-standard-for-stablecoins-rwas-and-other-tokens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-07",
-      "title": "Former Tether CIO seeks to sell stake in stablecoin issuer, Bloomberg reports",
-      "summary": "The reported transaction comes as Tether maintains it has no plans to go public, even as other crypto companie…",
-      "url": "https://cointelegraph.com/news/former-tether-cio-seeks-to-sell-stake-in-stablecoin-issuer-bloomberg-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-07",
-      "title": "Circle’s USDC is leaving Tether behind in the stablecoin volume race, new data from Visa shows",
-      "summary": "As Wall Street banks adopt digital currencies for faster settlements, overall trading volume spiked 63% in jus…",
-      "url": "https://www.coindesk.com/business/2026/07/06/circle-s-usdc-is-leaving-tether-behind-in-the-stablecoin-volume-race",
-      "important": true
     }
   ]
 }
