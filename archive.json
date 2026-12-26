@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T08:45:22+09:00",
+  "updated": "2026-12-27T08:26:23+09:00",
   "items": [
+    {
+      "date": "2026-12-27",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional…",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
     {
       "date": "2026-12-26",
       "title": "SBI、海外投資家が24時間取引できる円建てMMFをブロックチェーン上で提供へ",
@@ -6993,13 +7000,6 @@
       "summary": "堀江貴文氏が動画内で全東信破産後の代替決済としてJPYCに言及。WebX 2026では「AIがお金を使う日」をテーマに、JPYC岡部典孝CEOとの特別対談セッションが予定されている。",
       "url": "https://coinpost.jp/?p=722878",
       "important": true
-    },
-    {
-      "date": "2026-07-08",
-      "title": "テザー、ビットコインネイティブのUSDT展開へ。UTEXO活用で＝報道",
-      "summary": "Bitcoin MagazineがUTEXOの取り組みを紹介 米ドル建てステーブルコイン「USDT」発行企業のテザー（Tether）が、ビットコイン（Bitcoin）でネイティブUSDTの提供を準備していると、米暗号資産…",
-      "url": "https://www.neweconomy.jp/posts/590450",
-      "important": false
     }
   ]
 }
