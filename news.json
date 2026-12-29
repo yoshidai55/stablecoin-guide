@@ -1,23 +1,11 @@
 {
-  "updated": "2026-12-28T08:32:21+09:00",
+  "updated": "2026-12-29T11:49:16+09:00",
   "items": [
     {
       "date": "2026-12-28",
       "title": "コインベース流出、8月から少額出金 事前準備の可能性＝分析",
       "summary": "米コインベースの自社資金流出で、関連が疑われるウォレット群が8月から少額の出金を重ねていたとBitqueryが分析した。流出前にバイビットへ送られた約60万USDCについては、Salusが凍結したと説明している。",
       "url": "https://coinpost.jp/?p=753927"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "SBI、海外投資家が24時間取引できる円建てMMFをブロックチェーン上で提供へ",
-      "summary": "SBIグローバルアセットマネジメントは、円建てMMFをトークン化した「JYM」を2027年1月15日からシンガポールで提供する予定だ。海外の適格投資家が24時間365日取引でき、円建てステーブルコインJPYSCでの決済も…",
-      "url": "https://coinpost.jp/?p=753901"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "政府、暗号資産ETFをNISA成長投資枠から除外する税制改正大綱を閣議決定",
-      "summary": "政府は25日、暗号資産ETFをNISA成長投資枠から除外する2027年度税制改正大綱を閣議決定した。信託型ステーブルコインの調書提出は不要となり、海外金融機関が受け取る証拠金利子の非課税特例には一定の暗号資産デリバティブ…",
-      "url": "https://coinpost.jp/?p=753902"
     },
     {
       "date": "2026-12-25",
@@ -36,6 +24,12 @@
       "title": "SBIらの円建てステーブルコイン「JPYSC」、来年1/6から外部ウォレットとの入出庫に対応へ",
       "summary": "SBI VCトレードで外部ウォレットとの入出庫が可能に SBIホールディングス、SBI新生銀行、SBI新生信託銀行、SBI VCトレード、スターテイルグループ（Startale Group）が、円建てステーブルコイン「ジ…",
       "url": "https://www.neweconomy.jp/posts/637149"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional…",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }
