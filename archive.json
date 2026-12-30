@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-28T08:32:21+09:00",
+  "updated": "2026-12-30T10:13:31+09:00",
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging m…",
+      "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping …",
+      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "仮想通貨を知る人の投資経験率、日本12％・米国45％ SBI系調査",
+      "summary": "SBI金融経済研究所が28日に公表した日米調査で、仮想通貨を知る人のうち投資経験がある割合は日本12％、米国45％だった。日本の20代は26％に上る。ステーブルコインの認知度や保有目的、金融資産に占める現預金の比率にも日…",
+      "url": "https://coinpost.jp/?p=754028",
+      "important": false
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances…",
+      "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+      "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 i…",
+      "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
     {
       "date": "2026-12-28",
       "title": "コインベース流出、8月から少額出金 事前準備の可能性＝分析",
@@ -6964,41 +6999,6 @@
       "title": "【7/7話題】ソニー銀行が米国でステーブルコイン事業展開へ、ネットスターズがカントン財団とMOU、ストラテジーが3588BTC売却など（音声ニュース）",
       "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
       "url": "https://www.neweconomy.jp/posts/590195",
-      "important": false
-    },
-    {
-      "date": "2026-07-08",
-      "title": "Vanguard seeks digital assets chief after years of crypto skepticism",
-      "summary": "The asset manager is hiring a head of digital assets to lead its strategy for tokenization, stablecoins, block…",
-      "url": "https://cointelegraph.com/news/vanguard-seeks-digital-assets-chief-after-years-of-crypto-skepticism?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-08",
-      "title": "USDT wins payments, USDC wins DeFi as stablecoins diverge: Dune",
-      "summary": "Dune data shows Tether's USDT has become crypto’s dominant payments stablecoin while Circle's USDC powers DeFi…",
-      "url": "https://cointelegraph.com/news/usdt-wins-payments-usdc-wins-defi-as-stablecoins-diverge-dune?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-08",
-      "title": "Tether invests in Mercado Bitcoin as blockchain finance expands in Latin America",
-      "summary": "Mercado Bitcoin will use the funding to expand tokenized finance across Latin America, adding to Tether's grow…",
-      "url": "https://cointelegraph.com/news/tether-invests-20m-in-mercado-bitcoin-to-expand-tokenized-finance-in-latin-america?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-08",
-      "title": "データチェーン、三菱UFJ銀行にオンチェーン金融インフラ技術基盤構築に向けた技術アドバイザリー開始",
-      "summary": "データチェーンが三菱UFJ銀行に技術アドバイス ブロックチェーン技術に関する企画・開発を行う国内企業のデータチェーン（Datachain）が、三菱UFJ銀行に対し、ステーブルコインをはじめとするオンチェーン金融インフラの…",
-      "url": "https://www.neweconomy.jp/posts/590490",
-      "important": false
-    },
-    {
-      "date": "2026-07-08",
-      "title": "「USDT対USDC」構図に変化、決済はUSDT DeFiはUSDCが優勢に＝Dune分析",
-      "summary": "Duneの最新レポートで、USDTとUSDCの役割分化が鮮明になった。決済分野はUSDTが圧倒的シェアを握る一方、DeFiエコシステムではUSDCが優勢となっている。一方、Visaのオンチェーン分析では取引量におけるUS…",
-      "url": "https://coinpost.jp/?p=722918",
       "important": false
     }
   ]
