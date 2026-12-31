@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-30T10:13:31+09:00",
+  "updated": "2026-12-31T09:54:32+09:00",
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "SBIグループ、「JPYSC」で中古建機1300万円の決済を実証。引渡記録NFTも活用",
+      "summary": "中古建設機械の実取引で法人間決済を検証 SBIグループの昭和リース、同社の完全子会社であるトーザイ貿易、およびSBIソラナグローバル（SBI Solana Global）の3社が、円建てステーブルコイン「JPYSC」を活…",
+      "url": "https://www.neweconomy.jp/posts/637628"
+    },
     {
       "date": "2026-12-29",
       "title": "仮想通貨を知る人の投資経験率、日本12％・米国45％ SBI系調査",
@@ -8,34 +14,22 @@
       "url": "https://coinpost.jp/?p=754028"
     },
     {
-      "date": "2026-12-25",
-      "title": "【12/25話題】SBIらのJPYSCが1/6から入出庫対応へ、バーチャルオフィスの1SBCが利用料のJPYC払い導入へ、経産省がサカナAIを最大220億円支援へなど（音声ニュース）",
-      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
-      "url": "https://www.neweconomy.jp/posts/637170"
+      "date": "2026-12-31",
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoi…",
+      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "date": "2026-12-25",
-      "title": "ユーテクソ、ビットコインでブリッジ版USDTを発行。取引所での入出金対応も予定＝報道",
-      "summary": "RGBプロトコルを活用 ビットコイン（Bitcoin）向けのステーブルコイン決済基盤を開発するユーテクソ（UTEXO）が、米ドル建てステーブルコイン「USDT」のブリッジ版となるRGB資産をビットコインのメインネットで発…",
-      "url": "https://www.neweconomy.jp/posts/637189"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "SBIらの円建てステーブルコイン「JPYSC」、来年1/6から外部ウォレットとの入出庫に対応へ",
-      "summary": "SBI VCトレードで外部ウォレットとの入出庫が可能に SBIホールディングス、SBI新生銀行、SBI新生信託銀行、SBI VCトレード、スターテイルグループ（Startale Group）が、円建てステーブルコイン「ジ…",
-      "url": "https://www.neweconomy.jp/posts/637149"
+      "date": "2026-12-30",
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online pay…",
+      "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "date": "2026-12-30",
       "title": "Polygon’s $1T stablecoin year follows shift toward payments",
       "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging m…",
       "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping …",
-      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }

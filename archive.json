@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30T10:13:31+09:00",
+  "updated": "2026-12-31T09:54:31+09:00",
   "items": [
+    {
+      "date": "2026-12-31",
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoi…",
+      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": true
+    },
     {
       "date": "2026-12-30",
       "title": "Polygon’s $1T stablecoin year follows shift toward payments",
@@ -14,6 +21,20 @@
       "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping …",
       "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": true
+    },
+    {
+      "date": "2026-12-30",
+      "title": "SBIグループ、「JPYSC」で中古建機1300万円の決済を実証。引渡記録NFTも活用",
+      "summary": "中古建設機械の実取引で法人間決済を検証 SBIグループの昭和リース、同社の完全子会社であるトーザイ貿易、およびSBIソラナグローバル（SBI Solana Global）の3社が、円建てステーブルコイン「JPYSC」を活…",
+      "url": "https://www.neweconomy.jp/posts/637628",
+      "important": false
+    },
+    {
+      "date": "2026-12-30",
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online pay…",
+      "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
     },
     {
       "date": "2026-12-29",
@@ -6978,27 +6999,6 @@
       "title": "Revolut says USDT delisting is limited to EEA, Switzerland",
       "summary": "Revolut said USDT support remains unchanged outside EEA and Switzerland as it winds down the stablecoin offeri…",
       "url": "https://cointelegraph.com/news/revolut-usdt-delisting-limited-eea-switzerland?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
-    },
-    {
-      "date": "2026-07-09",
-      "title": "Sony secures conditional approval to set up U.S. stablecoin trust bank",
-      "summary": "The New York-based subsidiary, fully owned by Sony Bank, will be capitalized with $40 million to support its u…",
-      "url": "https://www.coindesk.com/business/2026/07/09/sony-secures-conditional-approval-to-set-up-u-s-stablecoin-trust-bank",
-      "important": true
-    },
-    {
-      "date": "2026-07-09",
-      "title": "Bank of Korea stands firm on bank-led stablecoin push as deposit token pilots advance",
-      "summary": "The Bank of Korea reiterated its call for bank-led won stablecoin issuance while advancing deposit token pilot…",
-      "url": "https://cointelegraph.com/news/bank-of-korea-bank-led-stablecoins-deposit-token-pilots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": true
-    },
-    {
-      "date": "2026-07-08",
-      "title": "【7/7話題】ソニー銀行が米国でステーブルコイン事業展開へ、ネットスターズがカントン財団とMOU、ストラテジーが3588BTC売却など（音声ニュース）",
-      "summary": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif…",
-      "url": "https://www.neweconomy.jp/posts/590195",
       "important": false
     }
   ]
