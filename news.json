@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:54:32+09:00",
+  "updated": "2027-01-01T10:15:16+09:00",
   "items": [
     {
       "date": "2026-12-30",
@@ -14,6 +14,12 @@
       "url": "https://coinpost.jp/?p=754028"
     },
     {
+      "date": "2027-01-01",
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executive…",
+      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "date": "2026-12-31",
       "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
       "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoi…",
@@ -24,12 +30,6 @@
       "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
       "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online pay…",
       "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging m…",
-      "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }

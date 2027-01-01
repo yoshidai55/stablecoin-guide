@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-31T09:54:31+09:00",
+  "updated": "2027-01-01T10:15:16+09:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executive…",
+      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "important": false
+    },
     {
       "date": "2026-12-31",
       "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
@@ -6993,13 +7000,6 @@
       "summary": "Sony Bank received preliminary approval from the Office of the Comptroller of the Currency to establish a US s…",
       "url": "https://cointelegraph.com/news/sony-bank-preliminary-approval-us-stablecoin-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "important": true
-    },
-    {
-      "date": "2026-07-09",
-      "title": "Revolut says USDT delisting is limited to EEA, Switzerland",
-      "summary": "Revolut said USDT support remains unchanged outside EEA and Switzerland as it winds down the stablecoin offeri…",
-      "url": "https://cointelegraph.com/news/revolut-usdt-delisting-limited-eea-switzerland?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "important": false
     }
   ]
 }
