@@ -1,17 +1,11 @@
 {
-  "updated": "2027-01-01T10:15:16+09:00",
+  "updated": "2027-01-02T10:06:06+09:00",
   "items": [
     {
       "date": "2026-12-30",
       "title": "SBIグループ、「JPYSC」で中古建機1300万円の決済を実証。引渡記録NFTも活用",
       "summary": "中古建設機械の実取引で法人間決済を検証 SBIグループの昭和リース、同社の完全子会社であるトーザイ貿易、およびSBIソラナグローバル（SBI Solana Global）の3社が、円建てステーブルコイン「JPYSC」を活…",
       "url": "https://www.neweconomy.jp/posts/637628"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "仮想通貨を知る人の投資経験率、日本12％・米国45％ SBI系調査",
-      "summary": "SBI金融経済研究所が28日に公表した日米調査で、仮想通貨を知る人のうち投資経験がある割合は日本12％、米国45％だった。日本の20代は26％に上る。ステーブルコインの認知度や保有目的、金融資産に占める現預金の比率にも日…",
-      "url": "https://coinpost.jp/?p=754028"
     },
     {
       "date": "2027-01-01",
@@ -24,12 +18,6 @@
       "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
       "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoi…",
       "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-      "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online pay…",
-      "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }
